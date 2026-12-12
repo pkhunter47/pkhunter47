@@ -334,12 +334,16 @@ def render_stats(calendar: dict, created_at: str, theme: str) -> str:
     created = datetime.fromisoformat(created_at.replace("Z", "+00:00"))
     since = created.strftime("%b %d, %Y")
     dark = theme == "dark"
-    bg = "#10111f" if dark else "#ffffff"
-    panel = "#181627" if dark else "#f5f8fb"
-    border = "#302a42" if dark else "#dbe3eb"
-    title = "#f7f5ff" if dark else "#192436"
-    muted = "#a8a4bd" if dark else "#607083"
-    accents = ["#ff4e9b", "#f5c842", "#55d6c2"]
+    bg = "#091523" if dark else "#ffffff"
+    panel = "#101e2d" if dark else "#f1f7fa"
+    border = "#1d3447" if dark else "#d8e1e8"
+    title = "#edf7ff" if dark else "#152535"
+    muted = "#9bb0c1" if dark else "#596d7d"
+    accents = (
+        ["#55e2cd", "#77d7f4", "#71efc9"]
+        if dark
+        else ["#08765f", "#0b8ea6", "#238ab5"]
+    )
     metrics = [
         (200, f"{total:,}", "PUBLIC CONTRIBUTIONS", f"Since {since}"),
         (600, f"{active_streak}", "CURRENT STREAK", "consecutive days"),
@@ -349,7 +353,7 @@ def render_stats(calendar: dict, created_at: str, theme: str) -> str:
         '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">',
         '<title id="title">GitHub contribution and streak statistics for Protik Biswas</title>',
         '<desc id="desc">All-time public GitHub contributions, current consecutive-day streak, and longest consecutive-day streak.</desc>',
-        f'<rect x="1" y="1" width="1198" height="218" rx="22" fill="{bg}" stroke="{border}"/>',
+        f'<rect x="1" y="1" width="1198" height="218" rx="22" fill="{bg}" stroke="{border}"><animate attributeName="stroke-opacity" values=".55;1;.55" dur="5s" repeatCount="indefinite"/></rect>',
         f'<text x="34" y="34" fill="{title}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">GITHUB STATS · PUBLIC CONTRIBUTIONS</text>',
         f'<text x="1166" y="34" text-anchor="end" fill="{muted}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">Updated daily</text>',
         f'<path d="M24 52H1176" stroke="{border}"/>',
@@ -357,6 +361,8 @@ def render_stats(calendar: dict, created_at: str, theme: str) -> str:
         f'<rect x="420" y="66" width="360" height="130" rx="16" fill="{panel}"/>',
         f'<rect x="816" y="66" width="360" height="130" rx="16" fill="{panel}"/>',
         f'<path d="M402 78V184M798 78V184" stroke="{border}"/>',
+        f'<circle cx="600" cy="101" r="31" fill="none" stroke="{accents[1]}" stroke-width="2.5" stroke-opacity=".45"><animate attributeName="r" values="29;33;29" dur="3s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".25;.9;.25" dur="3s" repeatCount="indefinite"/></circle>',
+        f'<g transform="translate(600 101)"><circle cx="31" cy="0" r="3" fill="{accents[1]}"><animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="6s" repeatCount="indefinite"/></circle></g>',
     ]
     for (x, value, label, note), accent in zip(metrics, accents):
         svg.extend([
