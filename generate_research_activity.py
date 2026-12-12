@@ -13,7 +13,7 @@ import os
 import sys
 from datetime import datetime, timedelta, timezone
 from urllib.request import Request, urlopen
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 
 LOGIN = os.environ.get("PROFILE_LOGIN", "pkhunter47")
 API_URL = "https://api.github.com/graphql"
@@ -420,14 +420,14 @@ def render_activity_gif(calendar: dict, theme: str) -> Image.Image:
                 phase = frame_index * 2 * math.pi / frame_count - (index // 7) * 0.34 - (index % 7) * 0.24
                 pulse = (math.sin(phase) + 1) / 2
                 fill = blend(fill, palette[4], 0.20 + pulse * 0.56)
-                scan_x = GRID_X - 130 + (frame_index / (frame_count - 1)) * (GRID_W + 260)
+                scan_x = GRID_X + (frame_index / (frame_count - 1)) * (GRID_W - 1)
                 distance = abs((x + CELL / 2) - scan_x)
                 if distance < 48:
                     fill = blend(fill, palette[4], 0.78 * (1 - distance / 48))
             draw.rounded_rectangle((x, y, x + CELL, y + CELL), radius=3, fill=fill)
 
         # A soft, moving teal beam sweeps through the heatmap only.
-        scan_x = round(GRID_X - 120 + (frame_index / (frame_count - 1)) * (GRID_W + 240))
+        scan_x = round(GRID_X + (frame_index / (frame_count - 1)) * (GRID_W - 1))
         glow = Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
         gd = ImageDraw.Draw(glow)
         for offset in range(-64, 65):
@@ -446,6 +446,13 @@ def render_activity_gif(calendar: dict, theme: str) -> Image.Image:
                 gd.rounded_rectangle((x - 5, y - 5, x + CELL + 5, y + CELL + 5),
                                      radius=8, fill=(85, 226, 205, strength))
         glow = glow.filter(ImageFilter.GaussianBlur(9))
+        # Clip the blurred glow to the calendar bounds so it never reaches the weekly chart.
+        clip = Image.new("L", (WIDTH, HEIGHT), 0)
+        ImageDraw.Draw(clip).rectangle(
+            (GRID_X, GRID_Y, GRID_X + GRID_W - 1, GRID_Y + 7 * STEP - GAP - 1),
+            fill=255,
+        )
+        glow.putalpha(ImageChops.multiply(glow.getchannel("A"), clip))
         base = Image.alpha_composite(base.convert("RGBA"), glow).convert("RGB")
         # Keep a crisp, bright leading edge so the motion is visible at profile size.
         core = Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
@@ -454,6 +461,7 @@ def render_activity_gif(calendar: dict, theme: str) -> Image.Image:
         base = Image.alpha_composite(base.convert("RGBA"), core).convert("RGB")
         draw = ImageDraw.Draw(base)
 
+        draw.line((904, 91, 904, 246), fill=border, width=1)
         draw.text((GRAPH_X, 91), "WEEKLY PACE", fill=body, font=f_tiny)
         draw.line((GRAPH_X, GRAPH_Y + GRAPH_H, GRAPH_X + GRAPH_W, GRAPH_Y + GRAPH_H), fill=border, width=1)
         if len(graph_points) > 1:
