@@ -30,9 +30,9 @@ CGPA: **3.94/4.00** · BSc coursework completed November 2026 · Degree conferra
 <p align="center">
   <a href="https://pkhunter47.github.io/activity/" title="Open the interactive animated GitHub activity dashboard">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.gif?v=20261213g" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-light.gif?v=20261213g" />
-      <img src="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.gif?v=20261213g" alt="Animated teal public GitHub contribution calendar and weekly activity trend" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.gif?v=20261213h" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-light.gif?v=20261213h" />
+      <img src="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.gif?v=20261213h" alt="Animated teal public GitHub contribution calendar and weekly activity trend" />
     </picture>
   </a>
 </p>
