@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+<title id="title">GitHub contribution and streak statistics for Protik Biswas</title>
+<desc id="desc">All-time public GitHub contributions, current consecutive-day streak, and longest consecutive-day streak.</desc>
+<rect x="1" y="1" width="1198" height="218" rx="22" fill="#ffffff" stroke="#dbe3eb"/>
+<text x="34" y="34" fill="#192436" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">GITHUB STATS · PUBLIC CONTRIBUTIONS</text>
+<text x="1166" y="34" text-anchor="end" fill="#607083" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">Updated daily</text>
+<path d="M24 52H1176" stroke="#dbe3eb"/>
+<rect x="24" y="66" width="360" height="130" rx="16" fill="#f5f8fb"/>
+<rect x="420" y="66" width="360" height="130" rx="16" fill="#f5f8fb"/>
+<rect x="816" y="66" width="360" height="130" rx="16" fill="#f5f8fb"/>
+<path d="M402 78V184M798 78V184" stroke="#dbe3eb"/>
+<text x="200" y="111" text-anchor="middle" fill="#ff4e9b" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="800">208</text>
+<text x="200" y="145" text-anchor="middle" fill="#192436" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">PUBLIC CONTRIBUTIONS</text>
+<text x="200" y="171" text-anchor="middle" fill="#607083" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Since Dec 18, 2023</text>
+<circle cx="200" cy="187" r="2.5" fill="#ff4e9b"><animate attributeName="opacity" values=".35;1;.35" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="600" y="111" text-anchor="middle" fill="#f5c842" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="800">1</text>
+<text x="600" y="145" text-anchor="middle" fill="#192436" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">CURRENT STREAK</text>
+<text x="600" y="171" text-anchor="middle" fill="#607083" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">consecutive days</text>
+<circle cx="600" cy="187" r="2.5" fill="#f5c842"><animate attributeName="opacity" values=".35;1;.35" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="1000" y="111" text-anchor="middle" fill="#55d6c2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="800">4</text>
+<text x="1000" y="145" text-anchor="middle" fill="#192436" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">LONGEST STREAK</text>
+<text x="1000" y="171" text-anchor="middle" fill="#607083" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">consecutive days</text>
+<circle cx="1000" cy="187" r="2.5" fill="#55d6c2"><animate attributeName="opacity" values=".35;1;.35" dur="2.6s" repeatCount="indefinite"/></circle>
+</svg>
