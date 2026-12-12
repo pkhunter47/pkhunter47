@@ -79,17 +79,17 @@ def get_calendar() -> dict:
 
 
 def get_all_time_calendar(created_at: str) -> dict:
-    """Fetch the public contribution calendar since the profile was created."""
+    """Fetch public contribution history in API-safe windows and merge unique dates."""
     token = os.environ.get("GITHUB_TOKEN")
     if not token:
         raise RuntimeError("GITHUB_TOKEN is missing.")
+    start = datetime.fromisoformat(created_at.replace("Z", "+00:00"))
     end = datetime.now(timezone.utc).replace(hour=23, minute=59, second=59, microsecond=0)
     query = """
     query($login: String!, $from: DateTime!, $to: DateTime!) {
       user(login: $login) {
         contributionsCollection(from: $from, to: $to) {
           contributionCalendar {
-            totalContributions
             weeks {
               contributionDays {
                 date
@@ -101,29 +101,61 @@ def get_all_time_calendar(created_at: str) -> dict:
       }
     }
     """
-    variables = {"login": LOGIN, "from": created_at, "to": end.isoformat().replace("+00:00", "Z")}
-    body = json.dumps({"query": query, "variables": variables}).encode("utf-8")
-    request = Request(
-        API_URL,
-        data=body,
-        headers={
-            "Authorization": f"bearer {token}",
-            "Content-Type": "application/json",
-            "User-Agent": "pkhunter47-research-activity",
-        },
-        method="POST",
-    )
-    with urlopen(request, timeout=30) as response:
-        payload = json.loads(response.read().decode("utf-8"))
-    if payload.get("errors"):
-        raise RuntimeError("GitHub GraphQL error: " + json.dumps(payload["errors"]))
-    user = payload.get("data", {}).get("user")
-    if not user:
-        raise RuntimeError(f"Could not read public GitHub profile for {LOGIN}.")
-    calendar = user["contributionsCollection"]["contributionCalendar"]
-    if not calendar.get("weeks"):
+    counts_by_date = {}
+    cursor = start
+    while cursor <= end:
+        chunk_end = min(cursor + timedelta(days=364), end)
+        variables = {
+            "login": LOGIN,
+            "from": cursor.isoformat().replace("+00:00", "Z"),
+            "to": chunk_end.isoformat().replace("+00:00", "Z"),
+        }
+        body = json.dumps({"query": query, "variables": variables}).encode("utf-8")
+        request = Request(
+            API_URL,
+            data=body,
+            headers={
+                "Authorization": f"bearer {token}",
+                "Content-Type": "application/json",
+                "User-Agent": "pkhunter47-research-activity",
+            },
+            method="POST",
+        )
+        with urlopen(request, timeout=30) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+        if payload.get("errors"):
+            raise RuntimeError("GitHub GraphQL error: " + json.dumps(payload["errors"]))
+        user = payload.get("data", {}).get("user")
+        if not user:
+            raise RuntimeError(f"Could not read public GitHub profile for {LOGIN}.")
+        calendar = user["contributionsCollection"]["contributionCalendar"]
+        for week in calendar.get("weeks", []):
+            for day in week["contributionDays"]:
+                date_text = day["date"]
+                day_date = datetime.strptime(date_text, "%Y-%m-%d").date()
+                if start.date() <= day_date <= end.date():
+                    # Adjacent windows can include the same boundary week; keep one value.
+                    counts_by_date[day_date] = max(
+                        counts_by_date.get(day_date, 0),
+                        int(day["contributionCount"]),
+                    )
+        cursor = chunk_end + timedelta(seconds=1)
+    if not counts_by_date:
         raise RuntimeError("GitHub returned an empty all-time contribution calendar.")
-    return calendar
+    all_days = []
+    day_date = start.date()
+    while day_date <= end.date():
+        all_days.append({
+            "date": day_date.isoformat(),
+            "contributionCount": counts_by_date.get(day_date, 0),
+        })
+        day_date += timedelta(days=1)
+    weeks = [
+        {"contributionDays": all_days[index:index + 7]}
+        for index in range(0, len(all_days), 7)
+    ]
+    total = sum(day["contributionCount"] for day in all_days)
+    return {"totalContributions": total, "weeks": weeks}
 
 
 def current_streak(days: list[dict]) -> int:
