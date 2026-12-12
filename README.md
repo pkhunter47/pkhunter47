@@ -29,9 +29,9 @@ CGPA: **3.94/4.00** · BSc coursework completed November 2026 · Degree conferra
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-light.svg" />
-    <img src="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.svg" alt="Custom animated public GitHub contribution calendar and weekly activity trend, refreshed daily" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.svg?v=20261213d" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-light.svg?v=20261213d" />
+    <img src="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.svg?v=20261213d" alt="Custom animated public GitHub contribution calendar and weekly activity trend, refreshed daily" />
   </picture>
 </p>
 
