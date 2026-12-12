@@ -526,6 +526,22 @@ def render_stats(calendar: dict, created_at: str, theme: str) -> str:
 
 def main() -> int:
     calendar, created_at = get_calendar()
+    recent_days, recent_weeks = contributions(calendar)
+    activity_data = {
+        "login": LOGIN,
+        "generatedAt": datetime.now(timezone.utc).isoformat(),
+        "totalContributions": int(calendar["totalContributions"]),
+        "activeDays": sum(1 for day in recent_days if day["count"] > 0),
+        "longestStreak": longest_streak(recent_days),
+        "days": [
+            {"date": item["date"].isoformat(), "count": item["count"]}
+            for item in recent_days
+        ],
+        "weeklyContributions": recent_weeks,
+    }
+    with open("research-activity-data.json", "w", encoding="utf-8", newline="\\n") as output:
+        json.dump(activity_data, output, ensure_ascii=False, indent=2)
+        output.write("\\n")
     all_time_calendar = get_all_time_calendar(created_at)
     for theme in ("dark", "light"):
         filename = f"research-activity-{theme}.svg"
