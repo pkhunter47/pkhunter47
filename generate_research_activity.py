@@ -417,7 +417,7 @@ def render_activity_gif(calendar: dict, theme: str) -> Image.Image:
                 draw.text((x, 97), day.strftime("%b").upper(), fill=muted, font=f_tiny)
             fill = palette[level(item["count"])]
             if item["count"] > 0:
-                phase = frame_index * 2 * math.pi / frame_count - (index % 53) * 0.37
+                phase = frame_index * 2 * math.pi / frame_count - (index // 7) * 0.34 - (index % 7) * 0.24
                 pulse = (math.sin(phase) + 1) / 2
                 fill = blend(fill, palette[4], 0.20 + pulse * 0.56)
                 scan_x = GRID_X - 130 + (frame_index / (frame_count - 1)) * (GRID_W + 260)
@@ -430,14 +430,28 @@ def render_activity_gif(calendar: dict, theme: str) -> Image.Image:
         scan_x = round(GRID_X - 120 + (frame_index / (frame_count - 1)) * (GRID_W + 240))
         glow = Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
         gd = ImageDraw.Draw(glow)
-        for offset in range(-60, 61):
-            alpha = round(68 * (1 - abs(offset) / 61) ** 2)
+        for offset in range(-64, 65):
+            alpha = round(88 * (1 - abs(offset) / 65) ** 2)
             gd.line((scan_x + offset, GRID_Y - 2, scan_x + offset, GRID_Y + 7 * STEP - GAP + 2),
                     fill=(85, 226, 205, alpha))
-        gd.line((scan_x, GRID_Y - 4, scan_x, GRID_Y + 7 * STEP - GAP + 4),
-                fill=(85, 226, 205, 150), width=2)
-        glow = glow.filter(ImageFilter.GaussianBlur(8))
+        # Contribution cells brighten as the scanner passes, with a soft halo around them.
+        for index, item in enumerate(days):
+            if item["count"] <= 0:
+                continue
+            x = GRID_X + (index // 7) * STEP
+            y = GRID_Y + (index % 7) * STEP
+            distance = abs((x + CELL / 2) - scan_x)
+            if distance < 76:
+                strength = round(155 * (1 - distance / 76))
+                gd.rounded_rectangle((x - 5, y - 5, x + CELL + 5, y + CELL + 5),
+                                     radius=8, fill=(85, 226, 205, strength))
+        glow = glow.filter(ImageFilter.GaussianBlur(9))
         base = Image.alpha_composite(base.convert("RGBA"), glow).convert("RGB")
+        # Keep a crisp, bright leading edge so the motion is visible at profile size.
+        core = Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
+        ImageDraw.Draw(core).line((scan_x, GRID_Y - 4, scan_x, GRID_Y + 7 * STEP - GAP + 4),
+                                  fill=(125, 255, 235, 185), width=2)
+        base = Image.alpha_composite(base.convert("RGBA"), core).convert("RGB")
         draw = ImageDraw.Draw(base)
 
         draw.text((GRAPH_X, 91), "WEEKLY PACE", fill=body, font=f_tiny)
