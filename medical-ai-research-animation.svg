@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">Protik Biswas — Medical AI research map</title>
+  <desc id="desc">Animated map of medical imaging, histology, MRI, ultrasound, biosignals, and endoscopy vision-language research connected through multimodal machine learning. Decorative identity artwork; it does not encode results or contribution counts.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07101d"/>
+      <stop offset=".55" stop-color="#0b1b2a"/>
+      <stop offset="1" stop-color="#11152c"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2de1d0"/>
+      <stop offset="1" stop-color="#7c9dff"/>
+    </linearGradient>
+    <linearGradient id="titleGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#e8fbff"/>
+      <stop offset=".62" stop-color="#a8e7e8"/>
+      <stop offset="1" stop-color="#91aafa"/>
+    </linearGradient>
+    <radialGradient id="core">
+      <stop stop-color="#1d485a"/>
+      <stop offset=".65" stop-color="#122e43"/>
+      <stop offset="1" stop-color="#0c1b2b"/>
+    </radialGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#9ad9e8" stroke-opacity=".045"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="380" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <rect width="1200" height="380" fill="url(#grid)"/>
+    <circle cx="270" cy="190" r="236" fill="#23d4c5" opacity=".045"/>
+    <circle cx="1040" cy="10" r="330" fill="#727eff" opacity=".045"/>
+    <path d="M520 32V348" stroke="#67859a" stroke-opacity=".24"/>
+    <path d="M0 350C180 300 340 405 525 345S870 320 1200 357" fill="none" stroke="#45d6d1" stroke-opacity=".12"/>
+
+    <!-- Six research modalities converge on one learning hub -->
+    <g fill="none" stroke="#54c9d2" stroke-opacity=".48" stroke-width="1.2">
+      <path d="M127 93L244 171"/>
+      <path d="M269 65L269 139"/>
+      <path d="M412 93L294 171"/>
+      <path d="M127 286L244 208"/>
+      <path d="M269 315L269 239"/>
+      <path d="M412 286L294 208"/>
+    </g>
+    <g fill="none" stroke="url(#line)" stroke-width="2" stroke-dasharray="3 10" stroke-linecap="round">
+      <path d="M127 93L244 171"><animate attributeName="stroke-dashoffset" from="0" to="-26" dur="2.1s" repeatCount="indefinite"/></path>
+      <path d="M269 65L269 139"><animate attributeName="stroke-dashoffset" from="0" to="-26" dur="1.8s" repeatCount="indefinite"/></path>
+      <path d="M412 93L294 171"><animate attributeName="stroke-dashoffset" from="0" to="-26" dur="2.5s" repeatCount="indefinite"/></path>
+      <path d="M127 286L244 208"><animate attributeName="stroke-dashoffset" from="0" to="-26" dur="2.3s" repeatCount="indefinite"/></path>
+      <path d="M269 315L269 239"><animate attributeName="stroke-dashoffset" from="0" to="-26" dur="2s" repeatCount="indefinite"/></path>
+      <path d="M412 286L294 208"><animate attributeName="stroke-dashoffset" from="0" to="-26" dur="2.7s" repeatCount="indefinite"/></path>
+    </g>
+    <g fill="#79eee3">
+      <circle cx="127" cy="93" r="3"/><circle cx="269" cy="65" r="3"/><circle cx="412" cy="93" r="3"/>
+      <circle cx="127" cy="286" r="3"/><circle cx="269" cy="315" r="3"/><circle cx="412" cy="286" r="3"/>
+    </g>
+
+    <!-- Research domain cards -->
+    <g font-family="Inter,Segoe UI,Arial,sans-serif">
+      <g transform="translate(40 61)">
+        <rect width="174" height="62" rx="13" fill="#0d2130" stroke="#3c9f9d" stroke-opacity=".7"/>
+        <circle cx="29" cy="31" r="17" fill="#133a41" stroke="#45d8c8" stroke-opacity=".55"/>
+        <path d="M17 31Q29 19 41 31Q29 43 17 31Z" fill="none" stroke="#8cf4e5" stroke-width="1.6"/>
+        <circle cx="29" cy="31" r="4" fill="#8cf4e5"/>
+        <text x="54" y="28" fill="#edf7ff" font-size="12" font-weight="700">FUNDUS</text>
+        <text x="54" y="44" fill="#90aabb" font-size="9">ocular imaging</text>
+      </g>
+      <g transform="translate(182 34)">
+        <rect width="174" height="62" rx="13" fill="#111f34" stroke="#6e86df" stroke-opacity=".64"/>
+        <circle cx="29" cy="31" r="17" fill="#232d52" stroke="#98aaff" stroke-opacity=".6"/>
+        <circle cx="25" cy="27" r="6" fill="none" stroke="#c4ceff" stroke-width="1.4"/>
+        <circle cx="33" cy="35" r="6" fill="none" stroke="#8da5ff" stroke-width="1.4"/>
+        <circle cx="25" cy="35" r="4" fill="none" stroke="#c4ceff" stroke-width="1.2"/>
+        <text x="54" y="28" fill="#edf7ff" font-size="12" font-weight="700">HISTOLOGY</text>
+        <text x="54" y="44" fill="#90aabb" font-size="9">tissue + omics</text>
+      </g>
+      <g transform="translate(324 61)">
+        <rect width="174" height="62" rx="13" fill="#0d2130" stroke="#4a91c6" stroke-opacity=".72"/>
+        <circle cx="29" cy="31" r="17" fill="#14364c" stroke="#6dc7ff" stroke-opacity=".62"/>
+        <circle cx="29" cy="31" r="10" fill="none" stroke="#a8deff" stroke-width="1.6"/>
+        <circle cx="29" cy="31" r="4" fill="none" stroke="#a8deff" stroke-width="1.4"/>
+        <path d="M15 31H43M29 17V45" stroke="#a8deff" stroke-opacity=".7"/>
+        <text x="54" y="28" fill="#edf7ff" font-size="12" font-weight="700">MRI</text>
+        <text x="54" y="44" fill="#90aabb" font-size="9">brain imaging</text>
+      </g>
+      <g transform="translate(40 255)">
+        <rect width="174" height="62" rx="13" fill="#0d2130" stroke="#ca8d55" stroke-opacity=".7"/>
+        <circle cx="29" cy="31" r="17" fill="#3a2b28" stroke="#edb476" stroke-opacity=".65"/>
+        <path d="M15 31H20L24 23L29 39L34 27L38 34H43" fill="none" stroke="#ffd194" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="54" y="28" fill="#edf7ff" font-size="12" font-weight="700">ECG + PCG</text>
+        <text x="54" y="44" fill="#90aabb" font-size="9">synchronized signals</text>
+      </g>
+      <g transform="translate(182 282)">
+        <rect width="174" height="62" rx="13" fill="#111f34" stroke="#8f70d3" stroke-opacity=".7"/>
+        <circle cx="29" cy="31" r="17" fill="#2d2548" stroke="#bea0ff" stroke-opacity=".65"/>
+        <path d="M15 31Q19 23 23 31T31 31T39 31T43 31" fill="none" stroke="#d0bcff" stroke-width="1.6"/>
+        <path d="M17 38Q21 33 25 38T33 38T41 38" fill="none" stroke="#9e84e5" stroke-width="1"/>
+        <text x="54" y="28" fill="#edf7ff" font-size="12" font-weight="700">ULTRASOUND</text>
+        <text x="54" y="44" fill="#90aabb" font-size="9">efficient segmentation</text>
+      </g>
+      <g transform="translate(324 255)">
+        <rect width="174" height="62" rx="13" fill="#0d2130" stroke="#43b6a1" stroke-opacity=".7"/>
+        <circle cx="29" cy="31" r="17" fill="#153d39" stroke="#6ce5c2" stroke-opacity=".6"/>
+        <path d="M17 25H41V37H17Z" fill="none" stroke="#a4ffe0" stroke-width="1.4"/>
+        <path d="M20 34L24 29L28 33L33 27L38 34" fill="none" stroke="#a4ffe0" stroke-width="1.3"/>
+        <text x="54" y="28" fill="#edf7ff" font-size="12" font-weight="700">ENDOSCOPY</text>
+        <text x="54" y="44" fill="#90aabb" font-size="9">vision-language AI</text>
+      </g>
+    </g>
+
+    <!-- Animated multimodal learning hub -->
+    <g transform="translate(269 190)">
+      <circle r="55" fill="url(#core)" stroke="#57ddcf" stroke-opacity=".55" stroke-width="1.5"/>
+      <circle r="45" fill="none" stroke="#8beee2" stroke-opacity=".2" stroke-width="1"/>
+      <circle r="63" fill="none" stroke="url(#line)" stroke-width="2" stroke-dasharray="35 360" filter="url(#glow)">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="13s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="72" fill="none" stroke="#9d9aff" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 7">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="29s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="4" fill="#b7fff3" filter="url(#glow)">
+        <animateMotion path="M-63 0 A63 63 0 1 1 63 0 A63 63 0 1 1 -63 0" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="26" fill="#0b1726" stroke="#6ee9dd" stroke-opacity=".5"/>
+      <text x="0" y="4" text-anchor="middle" fill="#e7fffc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="1">MULTI</text>
+      <text x="0" y="18" text-anchor="middle" fill="#8fe8e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" letter-spacing="1.2">MODAL AI</text>
+      <circle r="91" fill="none" stroke="#46dacd" stroke-opacity=".28" stroke-width="1">
+        <animate attributeName="r" values="88;95;88" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values=".12;.45;.12" dur="4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Researcher identity -->
+    <g font-family="Inter,Segoe UI,Arial,sans-serif">
+      <text x="565" y="80" fill="#89e8df" font-size="12" font-weight="700" letter-spacing="3">MEDICAL AI · COMPUTER VISION · MULTIMODAL LEARNING</text>
+      <text x="560" y="137" fill="url(#titleGlow)" font-size="44" font-weight="750" letter-spacing=".3">PROTIK BISWAS</text>
+      <text x="565" y="169" fill="#d1dbea" font-size="17">AI/ML researcher building across images, signals, and language</text>
+      <path d="M565 193H1142" stroke="#547388" stroke-opacity=".38"/>
+      <text x="565" y="225" fill="#8fa7ba" font-size="10" font-weight="700" letter-spacing="2.4">RESEARCH PRACTICE</text>
+      <g font-size="11" font-weight="650">
+        <rect x="565" y="241" width="126" height="31" rx="15.5" fill="#123638" stroke="#36cfc0" stroke-opacity=".55"/>
+        <circle cx="581" cy="256.5" r="3.5" fill="#64eddb"/>
+        <text x="592" y="260" fill="#dcfffa">MEDICAL IMAGING</text>
+        <rect x="701" y="241" width="125" height="31" rx="15.5" fill="#202746" stroke="#8391ea" stroke-opacity=".6"/>
+        <circle cx="717" cy="256.5" r="3.5" fill="#a9b0ff"/>
+        <text x="728" y="260" fill="#e9eaff">MULTIMODAL AI</text>
+        <rect x="836" y="241" width="128" height="31" rx="15.5" fill="#382b27" stroke="#d99f68" stroke-opacity=".62"/>
+        <circle cx="852" cy="256.5" r="3.5" fill="#ffc782"/>
+        <text x="863" y="260" fill="#fff0da">EFFICIENT MODELS</text>
+        <rect x="974" y="241" width="168" height="31" rx="15.5" fill="#18323a" stroke="#63bdb6" stroke-opacity=".52"/>
+        <circle cx="990" cy="256.5" r="3.5" fill="#85e5d8"/>
+        <text x="1001" y="260" fill="#e1fbf6">CAREFUL EVALUATION</text>
+      </g>
+      <text x="565" y="309" fill="#b8c9d6" font-size="12">From representation learning to validation, calibration, and clear limitations.</text>
+      <g transform="translate(565 337)">
+        <circle cx="4" cy="0" r="3" fill="#5be3d2">
+          <animate attributeName="opacity" values="1;.25;1" dur="1.7s" repeatCount="indefinite"/>
+        </circle>
+        <text x="16" y="4" fill="#82a1b3" font-size="9" letter-spacing="1.8">IMAGING</text>
+        <path d="M84 0H120" stroke="#496c7a" stroke-width="1" stroke-dasharray="2 5"/>
+        <text x="133" y="4" fill="#82a1b3" font-size="9" letter-spacing="1.8">SIGNALS</text>
+        <path d="M202 0H238" stroke="#496c7a" stroke-width="1" stroke-dasharray="2 5"/>
+        <text x="251" y="4" fill="#82a1b3" font-size="9" letter-spacing="1.8">LANGUAGE</text>
+        <path d="M344 0H380" stroke="#496c7a" stroke-width="1" stroke-dasharray="2 5"/>
+        <text x="393" y="4" fill="#82a1b3" font-size="9" letter-spacing="1.8">REPRODUCIBLE ML</text>
+      </g>
+    </g>
+    <g fill="#c4fff4" opacity=".6">
+      <circle cx="565" cy="39" r="1.4"><animate attributeName="opacity" values=".2;.8;.2" dur="3.4s" repeatCount="indefinite"/></circle>
+      <circle cx="1140" cy="112" r="1.8"><animate attributeName="opacity" values=".2;.9;.2" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="1092" cy="337" r="1.4"><animate attributeName="opacity" values=".2;.9;.2" dur="3.1s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+</svg>
