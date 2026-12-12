@@ -45,6 +45,9 @@ jobs:
           if [ -f research-activity-dark.gif ] && [ -f research-activity-light.gif ]; then
             git add research-activity-dark.gif research-activity-light.gif
           fi
+          if [ -f research-activity-data.json ]; then
+            git add research-activity-data.json
+          fi
           if git diff --cached --quiet; then
             echo "Activity cards are already up to date."
             exit 0
