@@ -89,17 +89,11 @@ An ongoing study exploring transfer from binary cataract detection to five order
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-light.svg" />
-    <img src="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.svg" alt="Custom animated GitHub contribution calendar and weekly activity trend, refreshed daily from the public profile calendar" />
+    <img src="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.svg" alt="Custom animated public GitHub contribution calendar and weekly activity trend, refreshed daily" />
   </picture>
 </p>
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=pkhunter47&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub profile statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pkhunter47&layout=compact&hide_border=true&theme=tokyonight" alt="Most-used languages in public repositories" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=pkhunter47&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
+<p align="center"><sub>Generated with <a href="https://github.com/pkhunter47/pkhunter47/blob/main/generate_research_activity.py">Python</a> and <a href="https://github.com/pkhunter47/pkhunter47/blob/main/.github/workflows/research-activity.yml">GitHub Actions</a>. Public-only counts may omit private-repository activity.</sub></p>
 
 <div align="center">
 
