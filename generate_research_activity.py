@@ -387,7 +387,7 @@ def render_activity_gif(calendar: dict, theme: str) -> Image.Image:
 
     f_label, f_small, f_value, f_tiny = font(13, True), font(12), font(22, True), font(9)
     frames = []
-    frame_count = 28
+    frame_count = 36
     max_week = max(weeks) if weeks else 0
     graph_points = []
     for i, count in enumerate(weeks):
@@ -419,22 +419,24 @@ def render_activity_gif(calendar: dict, theme: str) -> Image.Image:
             if item["count"] > 0:
                 phase = frame_index * 2 * math.pi / frame_count - (index % 53) * 0.37
                 pulse = (math.sin(phase) + 1) / 2
-                fill = blend(fill, palette[4], 0.14 + pulse * 0.32)
+                fill = blend(fill, palette[4], 0.20 + pulse * 0.56)
                 scan_x = GRID_X - 130 + (frame_index / (frame_count - 1)) * (GRID_W + 260)
                 distance = abs((x + CELL / 2) - scan_x)
                 if distance < 48:
-                    fill = blend(fill, palette[4], 0.58 * (1 - distance / 48))
+                    fill = blend(fill, palette[4], 0.78 * (1 - distance / 48))
             draw.rounded_rectangle((x, y, x + CELL, y + CELL), radius=3, fill=fill)
 
         # A soft, moving teal beam sweeps through the heatmap only.
         scan_x = round(GRID_X - 120 + (frame_index / (frame_count - 1)) * (GRID_W + 240))
         glow = Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
         gd = ImageDraw.Draw(glow)
-        for offset in range(-48, 49):
-            alpha = round(28 * (1 - abs(offset) / 49) ** 2)
+        for offset in range(-60, 61):
+            alpha = round(68 * (1 - abs(offset) / 61) ** 2)
             gd.line((scan_x + offset, GRID_Y - 2, scan_x + offset, GRID_Y + 7 * STEP - GAP + 2),
                     fill=(85, 226, 205, alpha))
-        glow = glow.filter(ImageFilter.GaussianBlur(6))
+        gd.line((scan_x, GRID_Y - 4, scan_x, GRID_Y + 7 * STEP - GAP + 4),
+                fill=(85, 226, 205, 150), width=2)
+        glow = glow.filter(ImageFilter.GaussianBlur(8))
         base = Image.alpha_composite(base.convert("RGBA"), glow).convert("RGB")
         draw = ImageDraw.Draw(base)
 
@@ -464,7 +466,7 @@ def render_activity_gif(calendar: dict, theme: str) -> Image.Image:
         f"research-activity-{theme}.gif",
         save_all=True,
         append_images=frames[1:],
-        duration=95,
+        duration=75,
         loop=0,
         optimize=True,
         disposal=2,
