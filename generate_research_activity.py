@@ -420,14 +420,14 @@ def render_activity_gif(calendar: dict, theme: str) -> Image.Image:
                 phase = frame_index * 2 * math.pi / frame_count - (index // 7) * 0.34 - (index % 7) * 0.24
                 pulse = (math.sin(phase) + 1) / 2
                 fill = blend(fill, palette[4], 0.20 + pulse * 0.56)
-                scan_x = GRID_X + (frame_index / (frame_count - 1)) * (GRID_W - 1)
+                scan_x = GRID_X + 52 + (frame_index / (frame_count - 1)) * (GRID_W - 1 - 104)
                 distance = abs((x + CELL / 2) - scan_x)
                 if distance < 48:
                     fill = blend(fill, palette[4], 0.78 * (1 - distance / 48))
             draw.rounded_rectangle((x, y, x + CELL, y + CELL), radius=3, fill=fill)
 
         # A soft, moving teal beam sweeps through the heatmap only.
-        scan_x = round(GRID_X + (frame_index / (frame_count - 1)) * (GRID_W - 1))
+        scan_x = round(GRID_X + 52 + (frame_index / (frame_count - 1)) * (GRID_W - 1 - 104))
         glow = Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
         gd = ImageDraw.Draw(glow)
         for offset in range(-64, 65):
