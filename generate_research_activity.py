@@ -12,6 +12,7 @@ import os
 import sys
 from datetime import datetime, timedelta, timezone
 from urllib.request import Request, urlopen
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 LOGIN = os.environ.get("PROFILE_LOGIN", "pkhunter47")
 API_URL = "https://api.github.com/graphql"
@@ -337,6 +338,137 @@ def render(calendar: dict, theme: str) -> str:
 
 
 
+def render_activity_gif(calendar: dict, theme: str) -> Image.Image:
+    """Create a genuinely animated GIF because GitHub's README image proxy can flatten SVG animation."""
+    days, weeks = contributions(calendar)
+    total = int(calendar["totalContributions"])
+    active = sum(1 for day in days if day["count"] > 0)
+    streak = longest_streak(days)
+    dark = theme == "dark"
+    palette = (
+        ["#111c2b", "#17443f", "#17796a", "#25b89d", "#75f0d0"]
+        if dark
+        else ["#e8edf2", "#c7eee3", "#77d2b8", "#2aa98d", "#08765f"]
+    )
+    bg = "#091523" if dark else "#ffffff"
+    border = "#1d3447" if dark else "#d8e1e8"
+    panel = "#101e2d" if dark else "#f1f7fa"
+    title = "#edf7ff" if dark else "#152535"
+    body = "#9bb0c1" if dark else "#596d7d"
+    muted = "#71899a" if dark else "#758897"
+    accent = "#55e2cd" if dark else "#058b78"
+    ink = "#effaff" if dark else "#17283a"
+
+    def font(size: int, bold: bool = False):
+        paths = (
+            ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+             "/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf"]
+            if bold else
+            ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+             "/usr/share/fonts/truetype/liberation2/LiberationSans-Regular.ttf"]
+        )
+        for path in paths:
+            try:
+                return ImageFont.truetype(path, size)
+            except OSError:
+                continue
+        return ImageFont.load_default()
+
+    def rgb(color: str):
+        value = color.lstrip("#")
+        return tuple(int(value[i:i + 2], 16) for i in (0, 2, 4))
+
+    def blend(left: str, right: str, amount: float):
+        a, b = rgb(left), rgb(right)
+        return tuple(round(a[i] * (1 - amount) + b[i] * amount) for i in range(3))
+
+    f_label, f_small, f_value, f_tiny = font(13, True), font(12), font(22, True), font(9)
+    frames = []
+    frame_count = 28
+    max_week = max(weeks) if weeks else 0
+    graph_points = []
+    for i, count in enumerate(weeks):
+        x = GRAPH_X + i * (GRAPH_W / max(1, len(weeks) - 1))
+        y = GRAPH_Y + GRAPH_H - (count / max(1, max_week)) * (GRAPH_H - 8)
+        graph_points.append((round(x), round(y)))
+
+    for frame_index in range(frame_count):
+        base = Image.new("RGB", (WIDTH, HEIGHT), bg)
+        draw = ImageDraw.Draw(base)
+        draw.rounded_rectangle((0, 0, WIDTH - 1, HEIGHT - 1), radius=22, fill=bg, outline=border, width=1)
+        draw.text((34, 23), "PUBLIC GITHUB CONTRIBUTIONS · LAST 12 MONTHS", fill=accent, font=f_label)
+        draw.text((34, 48), "Python-generated · refreshed daily from GitHub public API", fill=body, font=f_small)
+        draw.line((22, 86, 1178, 86), fill=border, width=1)
+        for x, label, value in zip((735, 883, 1031), ("CONTRIBUTIONS", "ACTIVE DAYS", "LONGEST STREAK"),
+                                   (f"{total:,}", f"{active:,}", f"{streak} days")):
+            draw.text((x, 20), label, fill=muted, font=f_tiny)
+            draw.text((x, 39), value, fill=ink, font=f_value)
+
+        month_seen = set()
+        for index, item in enumerate(days):
+            x = GRID_X + (index // 7) * STEP
+            y = GRID_Y + (index % 7) * STEP
+            day = item["date"]
+            if day.day <= 7 and (day.year, day.month) not in month_seen:
+                month_seen.add((day.year, day.month))
+                draw.text((x, 97), day.strftime("%b").upper(), fill=muted, font=f_tiny)
+            fill = palette[level(item["count"])]
+            if item["count"] > 0:
+                phase = frame_index * 2 * math.pi / frame_count - (index % 53) * 0.37
+                pulse = (math.sin(phase) + 1) / 2
+                fill = blend(fill, palette[4], 0.14 + pulse * 0.32)
+                scan_x = GRID_X - 130 + (frame_index / (frame_count - 1)) * (GRID_W + 260)
+                distance = abs((x + CELL / 2) - scan_x)
+                if distance < 48:
+                    fill = blend(fill, palette[4], 0.58 * (1 - distance / 48))
+            draw.rounded_rectangle((x, y, x + CELL, y + CELL), radius=3, fill=fill)
+
+        # A soft, moving teal beam sweeps through the heatmap only.
+        scan_x = round(GRID_X - 120 + (frame_index / (frame_count - 1)) * (GRID_W + 240))
+        glow = Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
+        gd = ImageDraw.Draw(glow)
+        for offset in range(-48, 49):
+            alpha = round(28 * (1 - abs(offset) / 49) ** 2)
+            gd.line((scan_x + offset, GRID_Y - 2, scan_x + offset, GRID_Y + 7 * STEP - GAP + 2),
+                    fill=(85, 226, 205, alpha))
+        glow = glow.filter(ImageFilter.GaussianBlur(6))
+        base = Image.alpha_composite(base.convert("RGBA"), glow).convert("RGB")
+        draw = ImageDraw.Draw(base)
+
+        draw.text((GRAPH_X, 91), "WEEKLY PACE", fill=body, font=f_tiny)
+        draw.line((GRAPH_X, GRAPH_Y + GRAPH_H, GRAPH_X + GRAPH_W, GRAPH_Y + GRAPH_H), fill=border, width=1)
+        if len(graph_points) > 1:
+            draw.line(graph_points, fill=accent, width=3, joint="curve")
+        draw.text((GRAPH_X, 234), f"weekly contributions · peak {max_week}", fill=muted, font=f_tiny)
+        if graph_points:
+            pos = (frame_index / frame_count) * (len(graph_points) - 1)
+            left = int(pos)
+            frac = pos - left
+            right = min(left + 1, len(graph_points) - 1)
+            px = round(graph_points[left][0] * (1 - frac) + graph_points[right][0] * frac)
+            py = round(graph_points[left][1] * (1 - frac) + graph_points[right][1] * frac)
+            draw.ellipse((px - 7, py - 7, px + 7, py + 7), fill=accent)
+            draw.ellipse((px - 3, py - 3, px + 3, py + 3), fill=ink)
+
+        draw.text((34, 271), "Less", fill=body, font=f_tiny)
+        for i, color in enumerate(palette):
+            draw.rounded_rectangle((68 + i * 17, 270, 80 + i * 17, 282), radius=3, fill=color)
+        draw.text((160, 271), "More", fill=body, font=f_tiny)
+        draw.text((925, 271), "Public-only view; private-repository activity may not appear.", fill=muted, font=f_tiny)
+        frames.append(base.convert("P", palette=Image.Palette.ADAPTIVE, colors=128))
+
+    frames[0].save(
+        f"research-activity-{theme}.gif",
+        save_all=True,
+        append_images=frames[1:],
+        duration=95,
+        loop=0,
+        optimize=True,
+        disposal=2,
+    )
+    return frames[0]
+
+
 def render_stats(calendar: dict, created_at: str, theme: str) -> str:
     """Render all-time public contributions and streaks as a compact profile card."""
     days, _ = contributions(calendar)
@@ -401,7 +533,9 @@ def main() -> int:
         with open(stats_filename, "w", encoding="utf-8", newline="\n") as output:
             output.write(render_stats(all_time_calendar, created_at, theme))
             output.write("\n")
-        print(f"Updated {filename} and {stats_filename}")
+        gif_filename = f"research-activity-{theme}.gif"
+        render_activity_gif(calendar, theme)
+        print(f"Updated {filename}, {gif_filename}, and {stats_filename}")
     return 0
 
 
