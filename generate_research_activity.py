@@ -188,9 +188,15 @@ def render(calendar: dict, theme: str) -> str:
             )
         fill = palette[level(item["count"])]
         label = f'{item["count"]} contribution{"s" if item["count"] != 1 else ""} on {day.strftime("%b")} {day.day}, {day.year}'
-        svg.append(
-            f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="3" fill="{fill}"><title>{html.escape(label)}</title></rect>'
-        )
+        if item["count"] > 0 and index % 5 == 2:
+            pulse_delay = (index % 9) * 0.31
+            svg.append(
+                f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="3" fill="{fill}"><title>{html.escape(label)}</title><animate attributeName="opacity" values="1;0.52;1" dur="2.4s" begin="{pulse_delay:.2f}s" repeatCount="indefinite"/></rect>'
+            )
+        else:
+            svg.append(
+                f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="3" fill="{fill}"><title>{html.escape(label)}</title></rect>'
+            )
 
     max_week = max(weeks) if weeks else 0
     points = []
