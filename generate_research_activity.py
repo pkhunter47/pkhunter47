@@ -160,7 +160,7 @@ def render(calendar: dict, theme: str) -> str:
         f'<rect width="{WIDTH}" height="{HEIGHT}" rx="22" fill="{bg}" stroke="{border}"/>',
         f'<path d="M22 86H1178" stroke="{border}"/>',
         f'<text x="34" y="37" fill="{chart_line}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2.5">PUBLIC GITHUB CONTRIBUTIONS · LAST 12 MONTHS</text>',
-        f'<text x="34" y="61" fill="{body}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">Python-generated · refreshed daily from GitHub's public API</text>',
+        f'<text x="34" y="61" fill="{body}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">Python-generated · refreshed daily from GitHub public API</text>',
     ]
 
     metrics = [
