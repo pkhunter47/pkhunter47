@@ -37,6 +37,18 @@ CGPA: **3.94/4.00** · BSc coursework completed November 2026 · Degree conferra
 
 <p align="center"><sub>Generated with <a href="https://github.com/pkhunter47/pkhunter47/blob/main/generate_research_activity.py">Python</a> and <a href="https://github.com/pkhunter47/pkhunter47/blob/main/.github/workflows/research-activity.yml">GitHub Actions</a>. Public-only counts may omit private-repository activity.</sub></p>
 
+## GitHub Stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-stats-dark.svg?v=20261213" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-stats-light.svg?v=20261213" />
+    <img src="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-stats-dark.svg?v=20261213" alt="Daily refreshed all-time public GitHub contributions, current streak, and longest streak" />
+  </picture>
+</p>
+
+<p align="center"><sub>All-time public contributions since account creation; private-repository activity may be omitted.</sub></p>
+
 <div align="center">
 
 *Building useful medical AI with careful evaluation.*
@@ -92,9 +104,9 @@ An ongoing study exploring transfer from binary cataract detection to five order
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge&logoColor=111827" alt="CatBoost" />
 </p>
-<p align="center"><b>Software, QA, and design</b></p>
+<p align="center"><b>Languages, frameworks, and developer tools</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,cs,selenium,git,github,figma,latex&perline=8" alt="C++, Java, C#, Selenium, Git, GitHub, Figma, and LaTeX" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,js,php,html,css,react,mysql,selenium,git,github,linux,figma,latex&perline=8" alt="C, C++, C#, Java, JavaScript, PHP, HTML, CSS, React, MySQL, Selenium, Git, GitHub, Linux, Figma, and LaTeX" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />
