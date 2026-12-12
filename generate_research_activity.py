@@ -339,25 +339,21 @@ def render_stats(calendar: dict, created_at: str, theme: str) -> str:
 
 
 
-if __name__ == "__main__":
-    try:
-        raise SystemExit(main())
-    except Exception as error:
-        print(f"Could not update the activity cards: {error}", file=sys.stderr)
-        raisedef main() -> int:
+def main() -> int:
     calendar, created_at = get_calendar()
     all_time_calendar = get_all_time_calendar(created_at)
     for theme in ("dark", "light"):
         filename = f"research-activity-{theme}.svg"
-        with open(filename, "w", encoding="utf-8", newline="\n") as output:
+        with open(filename, "w", encoding="utf-8", newline="\\n") as output:
             output.write(render(calendar, theme))
-            output.write("\n")
+            output.write("\\n")
         stats_filename = f"research-stats-{theme}.svg"
-        with open(stats_filename, "w", encoding="utf-8", newline="\n") as output:
+        with open(stats_filename, "w", encoding="utf-8", newline="\\n") as output:
             output.write(render_stats(all_time_calendar, created_at, theme))
-            output.write("\n")
+            output.write("\\n")
         print(f"Updated {filename} and {stats_filename}")
     return 0
+
 
 if __name__ == "__main__":
     try:
