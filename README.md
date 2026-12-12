@@ -6,10 +6,6 @@
 
 ### AI/ML Researcher · Medical AI · Efficient Computer Vision · Multimodal Learning
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=600&size=20&pause=1300&color=39D5C5&center=true&vCenter=true&width=760&lines=Medical+AI+%7C+Computer+Vision+Research;Efficient+Models+%7C+Careful+Evaluation;Multimodal+Health+AI+%7C+Reproducible+Research" alt="Animated research focus: medical AI, computer vision, multimodal health AI, and reproducible research" />
-</p>
-
 <img src="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/medical-ai-research-animation.svg?v=c773ae5" alt="Animated research map spanning medical imaging, histology, MRI, biosignals, endoscopy, and multimodal AI; decorative artwork, not a study image or result" width="100%">
 
 **Computer Science undergraduate · American International University-Bangladesh (AIUB)**  
