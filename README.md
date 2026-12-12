@@ -10,6 +10,8 @@ Computer Science undergraduate at American International University-Bangladesh (
 [![Portfolio](https://img.shields.io/badge/Portfolio-pkhunter47.github.io-0A66C2?style=for-the-badge)](https://pkhunter47.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Protik_Biswas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/protik-biswas-83001827b/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:protikbiswas3099@gmail.com)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--1621--8909-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-1621-8909)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-Protik_Biswas-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Protik-Biswas-4)
 
 </div>
 
@@ -54,3 +56,5 @@ Medical image analysis · Fundus photography · Histology · Multimodal learning
 - **Email** · [protikbiswas3099@gmail.com](mailto:protikbiswas3099@gmail.com)
 - **LinkedIn** · [Protik Biswas](https://www.linkedin.com/in/protik-biswas-83001827b/)
 - **Portfolio** · [pkhunter47.github.io](https://pkhunter47.github.io/)
+- **ORCID** · [0009-0004-1621-8909](https://orcid.org/0009-0004-1621-8909)
+- **ResearchGate** · [Protik Biswas](https://www.researchgate.net/profile/Protik-Biswas-4)
