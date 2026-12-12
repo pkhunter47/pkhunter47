@@ -41,9 +41,9 @@ CGPA: **3.94/4.00** · BSc coursework completed November 2026 · Degree conferra
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-stats-dark.svg?v=20261213" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-stats-light.svg?v=20261213" />
-    <img src="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-stats-dark.svg?v=20261213" alt="Daily refreshed all-time public GitHub contributions, current streak, and longest streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-stats-dark.svg?v=20261213b" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-stats-light.svg?v=20261213b" />
+    <img src="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-stats-dark.svg?v=20261213b" alt="Daily refreshed all-time public GitHub contributions, current streak, and longest streak" />
   </picture>
 </p>
 
@@ -51,7 +51,8 @@ CGPA: **3.94/4.00** · BSc coursework completed November 2026 · Degree conferra
 
 <div align="center">
 
-*Building useful medical AI with careful evaluation.*
+*✨ Building medical AI that clinicians can trust.*  
+*Careful evaluation, clear limitations, and reproducible work.*
 
 </div>
 
