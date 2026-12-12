@@ -25,6 +25,24 @@ CGPA: **3.94/4.00** · BSc coursework completed November 2026 · Degree conferra
 
 </div>
 
+## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-light.svg" />
+    <img src="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.svg" alt="Custom animated public GitHub contribution calendar and weekly activity trend, refreshed daily" />
+  </picture>
+</p>
+
+<p align="center"><sub>Generated with <a href="https://github.com/pkhunter47/pkhunter47/blob/main/generate_research_activity.py">Python</a> and <a href="https://github.com/pkhunter47/pkhunter47/blob/main/.github/workflows/research-activity.yml">GitHub Actions</a>. Public-only counts may omit private-repository activity.</sub></p>
+
+<div align="center">
+
+*Building useful medical AI with careful evaluation.*
+
+</div>
+
 ## Research profile
 
 I work on medical imaging, multimodal health AI, and applied machine learning. I focus on efficient models, careful evaluation, and clear reporting of limitations.
@@ -83,20 +101,3 @@ An ongoing study exploring transfer from binary cataract detection to five order
   <img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit" />
 </p>
 
-## GitHub activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-light.svg" />
-    <img src="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.svg" alt="Custom animated public GitHub contribution calendar and weekly activity trend, refreshed daily" />
-  </picture>
-</p>
-
-<p align="center"><sub>Generated with <a href="https://github.com/pkhunter47/pkhunter47/blob/main/generate_research_activity.py">Python</a> and <a href="https://github.com/pkhunter47/pkhunter47/blob/main/.github/workflows/research-activity.yml">GitHub Actions</a>. Public-only counts may omit private-repository activity.</sub></p>
-
-<div align="center">
-
-*Building useful medical AI with careful evaluation.*
-
-</div>
