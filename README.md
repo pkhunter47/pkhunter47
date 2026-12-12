@@ -30,13 +30,13 @@ CGPA: **3.94/4.00** · BSc coursework completed November 2026 · Degree conferra
 <p align="center">
   <a href="https://pkhunter47.github.io/activity/" title="Open the interactive animated GitHub activity dashboard">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.svg?v=20261213f" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-light.svg?v=20261213f" />
-      <img src="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.svg?v=20261213f" alt="Public GitHub contribution calendar and weekly activity trend; click to open an interactive code-animated dashboard" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.gif?v=20261213g" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-light.gif?v=20261213g" />
+      <img src="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-dark.gif?v=20261213g" alt="Animated teal public GitHub contribution calendar and weekly activity trend" />
     </picture>
   </a>
 </p>
-<p align="center"><a href="https://pkhunter47.github.io/activity/"><strong>↗ OPEN THE LIVE INTERACTIVE CONTRIBUTION DASHBOARD</strong></a></p>
+<p align="center"><a href="https://pkhunter47.github.io/activity/"><strong>↗ OPEN THE LIVE INTERACTIVE CODE DASHBOARD</strong></a></p>
 
 <p align="center"><sub>Generated with <a href="https://github.com/pkhunter47/pkhunter47/blob/main/generate_research_activity.py">Python</a> and <a href="https://github.com/pkhunter47/pkhunter47/blob/main/.github/workflows/research-activity.yml">GitHub Actions</a>. Public-only counts may omit private-repository activity.</sub></p>
 
