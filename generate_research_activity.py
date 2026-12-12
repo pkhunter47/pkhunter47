@@ -344,13 +344,13 @@ def main() -> int:
     all_time_calendar = get_all_time_calendar(created_at)
     for theme in ("dark", "light"):
         filename = f"research-activity-{theme}.svg"
-        with open(filename, "w", encoding="utf-8", newline="\\n") as output:
+        with open(filename, "w", encoding="utf-8", newline="\n") as output:
             output.write(render(calendar, theme))
-            output.write("\\n")
+            output.write("\n")
         stats_filename = f"research-stats-{theme}.svg"
-        with open(stats_filename, "w", encoding="utf-8", newline="\\n") as output:
+        with open(stats_filename, "w", encoding="utf-8", newline="\n") as output:
             output.write(render_stats(all_time_calendar, created_at, theme))
-            output.write("\\n")
+            output.write("\n")
         print(f"Updated {filename} and {stats_filename}")
     return 0
 
