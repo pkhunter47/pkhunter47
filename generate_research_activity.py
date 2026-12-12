@@ -18,6 +18,7 @@ API_URL = "https://api.github.com/graphql"
 QUERY = """
 query($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
+    createdAt
     contributionsCollection(from: $from, to: $to) {
       contributionCalendar {
         totalContributions
@@ -73,7 +74,73 @@ def get_calendar() -> dict:
     calendar = user["contributionsCollection"]["contributionCalendar"]
     if not calendar.get("weeks"):
         raise RuntimeError("GitHub returned an empty contribution calendar.")
+    return calendar, user["createdAt"]
+
+
+
+def get_all_time_calendar(created_at: str) -> dict:
+    """Fetch the public contribution calendar since the profile was created."""
+    token = os.environ.get("GITHUB_TOKEN")
+    if not token:
+        raise RuntimeError("GITHUB_TOKEN is missing.")
+    end = datetime.now(timezone.utc).replace(hour=23, minute=59, second=59, microsecond=0)
+    query = """
+    query($login: String!, $from: DateTime!, $to: DateTime!) {
+      user(login: $login) {
+        contributionsCollection(from: $from, to: $to) {
+          contributionCalendar {
+            totalContributions
+            weeks {
+              contributionDays {
+                date
+                contributionCount
+              }
+            }
+          }
+        }
+      }
+    }
+    """
+    variables = {"login": LOGIN, "from": created_at, "to": end.isoformat().replace("+00:00", "Z")}
+    body = json.dumps({"query": query, "variables": variables}).encode("utf-8")
+    request = Request(
+        API_URL,
+        data=body,
+        headers={
+            "Authorization": f"bearer {token}",
+            "Content-Type": "application/json",
+            "User-Agent": "pkhunter47-research-activity",
+        },
+        method="POST",
+    )
+    with urlopen(request, timeout=30) as response:
+        payload = json.loads(response.read().decode("utf-8"))
+    if payload.get("errors"):
+        raise RuntimeError("GitHub GraphQL error: " + json.dumps(payload["errors"]))
+    user = payload.get("data", {}).get("user")
+    if not user:
+        raise RuntimeError(f"Could not read public GitHub profile for {LOGIN}.")
+    calendar = user["contributionsCollection"]["contributionCalendar"]
+    if not calendar.get("weeks"):
+        raise RuntimeError("GitHub returned an empty all-time contribution calendar.")
     return calendar
+
+
+def current_streak(days: list[dict]) -> int:
+    """Count consecutive contribution days, allowing today to still be in progress."""
+    if not days:
+        return 0
+    end = len(days) - 1
+    if days[end]["count"] == 0:
+        end -= 1
+    if end < 0 or days[end]["count"] == 0:
+        return 0
+    streak = 0
+    for item in reversed(days[:end + 1]):
+        if item["count"] <= 0:
+            break
+        streak += 1
+    return streak
 
 
 def contributions(calendar: dict) -> tuple[list[dict], list[int]]:
@@ -225,16 +292,72 @@ def render(calendar: dict, theme: str) -> str:
     return "\n".join(svg)
 
 
-def main() -> int:
-    calendar = get_calendar()
+
+def render_stats(calendar: dict, created_at: str, theme: str) -> str:
+    """Render all-time public contributions and streaks as a compact profile card."""
+    days, _ = contributions(calendar)
+    total = int(calendar["totalContributions"])
+    active_streak = current_streak(days)
+    best_streak = longest_streak(days)
+    created = datetime.fromisoformat(created_at.replace("Z", "+00:00"))
+    since = created.strftime("%b %d, %Y")
+    dark = theme == "dark"
+    bg = "#10111f" if dark else "#ffffff"
+    panel = "#181627" if dark else "#f5f8fb"
+    border = "#302a42" if dark else "#dbe3eb"
+    title = "#f7f5ff" if dark else "#192436"
+    muted = "#a8a4bd" if dark else "#607083"
+    accents = ["#ff4e9b", "#f5c842", "#55d6c2"]
+    metrics = [
+        (200, f"{total:,}", "PUBLIC CONTRIBUTIONS", f"Since {since}"),
+        (600, f"{active_streak}", "CURRENT STREAK", "consecutive days"),
+        (1000, f"{best_streak}", "LONGEST STREAK", "consecutive days"),
+    ]
+    svg = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">',
+        '<title id="title">GitHub contribution and streak statistics for Protik Biswas</title>',
+        '<desc id="desc">All-time public GitHub contributions, current consecutive-day streak, and longest consecutive-day streak.</desc>',
+        f'<rect x="1" y="1" width="1198" height="218" rx="22" fill="{bg}" stroke="{border}"/>',
+        f'<text x="34" y="34" fill="{title}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">GITHUB STATS · PUBLIC CONTRIBUTIONS</text>',
+        f'<text x="1166" y="34" text-anchor="end" fill="{muted}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">Updated daily</text>',
+        f'<path d="M24 52H1176" stroke="{border}"/>',
+        f'<rect x="24" y="66" width="360" height="130" rx="16" fill="{panel}"/>',
+        f'<rect x="420" y="66" width="360" height="130" rx="16" fill="{panel}"/>',
+        f'<rect x="816" y="66" width="360" height="130" rx="16" fill="{panel}"/>',
+        f'<path d="M402 78V184M798 78V184" stroke="{border}"/>',
+    ]
+    for (x, value, label, note), accent in zip(metrics, accents):
+        svg.extend([
+            f'<text x="{x}" y="111" text-anchor="middle" fill="{accent}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="800">{html.escape(value)}</text>',
+            f'<text x="{x}" y="145" text-anchor="middle" fill="{title}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">{label}</text>',
+            f'<text x="{x}" y="171" text-anchor="middle" fill="{muted}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">{html.escape(note)}</text>',
+            f'<circle cx="{x}" cy="187" r="2.5" fill="{accent}"><animate attributeName="opacity" values=".35;1;.35" dur="2.6s" repeatCount="indefinite"/></circle>',
+        ])
+    svg.append("</svg>")
+    return chr(10).join(svg)
+
+
+
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except Exception as error:
+        print(f"Could not update the activity cards: {error}", file=sys.stderr)
+        raisedef main() -> int:
+    calendar, created_at = get_calendar()
+    all_time_calendar = get_all_time_calendar(created_at)
     for theme in ("dark", "light"):
         filename = f"research-activity-{theme}.svg"
         with open(filename, "w", encoding="utf-8", newline="\n") as output:
             output.write(render(calendar, theme))
             output.write("\n")
-        print(f"Updated {filename}")
+        stats_filename = f"research-stats-{theme}.svg"
+        with open(stats_filename, "w", encoding="utf-8", newline="\n") as output:
+            output.write(render_stats(all_time_calendar, created_at, theme))
+            output.write("\n")
+        print(f"Updated {filename} and {stats_filename}")
     return 0
-
 
 if __name__ == "__main__":
     try:
