@@ -539,9 +539,9 @@ def main() -> int:
         ],
         "weeklyContributions": recent_weeks,
     }
-    with open("research-activity-data.json", "w", encoding="utf-8", newline="\\n") as output:
+    with open("research-activity-data.json", "w", encoding="utf-8", newline="\n") as output:
         json.dump(activity_data, output, ensure_ascii=False, indent=2)
-        output.write("\\n")
+        output.write("\n")
     all_time_calendar = get_all_time_calendar(created_at)
     for theme in ("dark", "light"):
         filename = f"research-activity-{theme}.svg"
