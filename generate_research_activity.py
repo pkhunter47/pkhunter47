@@ -255,6 +255,12 @@ def render(calendar: dict, theme: str) -> str:
         '<feGaussianBlur stdDeviation="3" result="blur"/>',
         '<feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>',
         '</filter>',
+        '<clipPath id="heatmapClip"><rect x="{GRID_X}" y="{GRID_Y}" width="{GRID_W}" height="{7 * STEP - GAP}" rx="4"/></clipPath>',
+        '<linearGradient id="heatmapSweep" x1="0" y1="0" x2="1" y2="0">',
+        '<stop offset="0" stop-color="#55e2cd" stop-opacity="0"/>',
+        '<stop offset=".5" stop-color="#55e2cd" stop-opacity=".24"/>',
+        '<stop offset="1" stop-color="#55e2cd" stop-opacity="0"/>',
+        '</linearGradient>',
         '</defs>',
         f'<rect width="{WIDTH}" height="{HEIGHT}" rx="22" fill="{bg}" stroke="{border}"/>',
         f'<path d="M22 86H1178" stroke="{border}"/>',
@@ -287,15 +293,21 @@ def render(calendar: dict, theme: str) -> str:
             )
         fill = palette[level(item["count"])]
         label = f'{item["count"]} contribution{"s" if item["count"] != 1 else ""} on {day.strftime("%b")} {day.day}, {day.year}'
-        if item["count"] > 0 and index % 5 == 2:
-            pulse_delay = (index % 9) * 0.31
+        if item["count"] > 0:
+            pulse_delay = (index % 17) * 0.19
+            dim_opacity = "0.58" if item["count"] <= 2 else "0.72"
             svg.append(
-                f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="3" fill="{fill}"><title>{html.escape(label)}</title><animate attributeName="opacity" values="1;0.52;1" dur="2.4s" begin="{pulse_delay:.2f}s" repeatCount="indefinite"/></rect>'
+                f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="3" fill="{fill}"><title>{html.escape(label)}</title><animate attributeName="opacity" values="1;{dim_opacity};1" dur="3.2s" begin="{pulse_delay:.2f}s" repeatCount="indefinite"/></rect>'
             )
         else:
             svg.append(
                 f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="3" fill="{fill}"><title>{html.escape(label)}</title></rect>'
             )
+
+    # A soft teal scan travels across the heatmap only; labels and metrics remain still.
+    svg.append(
+        f'<g clip-path="url(#heatmapClip)"><rect x="{GRID_X - 170}" y="{GRID_Y}" width="170" height="{7 * STEP - GAP}" fill="url(#heatmapSweep)" opacity=".8"><animate attributeName="x" from="{GRID_X - 170}" to="{GRID_X + GRID_W}" dur="8s" repeatCount="indefinite"/></rect></g>'
+    )
 
     max_week = max(weeks) if weeks else 0
     points = []
