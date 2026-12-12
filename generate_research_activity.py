@@ -1,0 +1,238 @@
+#!/usr/bin/env python3
+"""Render Protik's GitHub contribution calendar as a themed animated SVG dashboard.
+
+The chart uses GitHub's public contribution calendar through the GraphQL API.
+It does not fabricate research metrics or infer publication outcomes.
+"""
+from __future__ import annotations
+
+import html
+import json
+import os
+import sys
+from datetime import datetime, timedelta, timezone
+from urllib.request import Request, urlopen
+
+LOGIN = os.environ.get("PROFILE_LOGIN", "pkhunter47")
+API_URL = "https://api.github.com/graphql"
+QUERY = """
+query($login: String!, $from: DateTime!, $to: DateTime!) {
+  user(login: $login) {
+    contributionsCollection(from: $from, to: $to) {
+      contributionCalendar {
+        totalContributions
+        weeks {
+          contributionDays {
+            date
+            contributionCount
+          }
+        }
+      }
+    }
+  }
+}
+"""
+WIDTH, HEIGHT = 1200, 318
+CELL, GAP = 12, 4
+STEP = CELL + GAP
+GRID_X, GRID_Y = 34, 116
+GRID_W = 53 * STEP - GAP
+GRAPH_X, GRAPH_Y, GRAPH_W, GRAPH_H = 925, 122, 235, 105
+
+
+def get_calendar() -> dict:
+    token = os.environ.get("GITHUB_TOKEN")
+    if not token:
+        raise RuntimeError("GITHUB_TOKEN is missing.")
+    now = datetime.now(timezone.utc)
+    end = now.replace(hour=23, minute=59, second=59, microsecond=0)
+    start = (end - timedelta(days=364)).replace(hour=0, minute=0, second=0)
+    variables = {
+        "login": LOGIN,
+        "from": start.isoformat().replace("+00:00", "Z"),
+        "to": end.isoformat().replace("+00:00", "Z"),
+    }
+    body = json.dumps({"query": QUERY, "variables": variables}).encode("utf-8")
+    request = Request(
+        API_URL,
+        data=body,
+        headers={
+            "Authorization": f"bearer {token}",
+            "Content-Type": "application/json",
+            "User-Agent": "pkhunter47-research-activity",
+        },
+        method="POST",
+    )
+    with urlopen(request, timeout=30) as response:
+        payload = json.loads(response.read().decode("utf-8"))
+    if payload.get("errors"):
+        raise RuntimeError("GitHub GraphQL error: " + json.dumps(payload["errors"]))
+    user = payload.get("data", {}).get("user")
+    if not user:
+        raise RuntimeError(f"Could not read public GitHub profile for {LOGIN}.")
+    calendar = user["contributionsCollection"]["contributionCalendar"]
+    if not calendar.get("weeks"):
+        raise RuntimeError("GitHub returned an empty contribution calendar.")
+    return calendar
+
+
+def contributions(calendar: dict) -> tuple[list[dict], list[int]]:
+    days = []
+    weeks = []
+    for week in calendar["weeks"]:
+        values = []
+        for day in week["contributionDays"]:
+            item = {
+                "date": datetime.strptime(day["date"], "%Y-%m-%d").date(),
+                "count": int(day["contributionCount"]),
+            }
+            days.append(item)
+            values.append(item["count"])
+        weeks.append(sum(values))
+    days.sort(key=lambda item: item["date"])
+    return days, weeks
+
+
+def longest_streak(days: list[dict]) -> int:
+    best = current = 0
+    previous = None
+    for item in days:
+        if item["count"] > 0:
+            if previous is not None and item["date"] == previous + timedelta(days=1):
+                current += 1
+            else:
+                current = 1
+            best = max(best, current)
+            previous = item["date"]
+        else:
+            current = 0
+            previous = None
+    return best
+
+
+def level(count: int) -> int:
+    if count <= 0:
+        return 0
+    if count <= 2:
+        return 1
+    if count <= 5:
+        return 2
+    if count <= 9:
+        return 3
+    return 4
+
+
+def render(calendar: dict, theme: str) -> str:
+    days, weeks = contributions(calendar)
+    total = int(calendar["totalContributions"])
+    active = sum(1 for day in days if day["count"] > 0)
+    streak = longest_streak(days)
+    dark = theme == "dark"
+    palette = (
+        ["#111c2b", "#17443f", "#17796a", "#25b89d", "#75f0d0"]
+        if dark
+        else ["#e8edf2", "#c7eee3", "#77d2b8", "#2aa98d", "#08765f"]
+    )
+    bg = "#091523" if dark else "#ffffff"
+    border = "#1d3447" if dark else "#d8e1e8"
+    title = "#edf7ff" if dark else "#152535"
+    body = "#9bb0c1" if dark else "#596d7d"
+    muted = "#71899a" if dark else "#758897"
+    chart_line = "#55e2cd" if dark else "#058b78"
+    chart_fill = "#36d6c0" if dark else "#16a58f"
+    grid_line = "#183040" if dark else "#e6edf1"
+    text_ink = "#effaff" if dark else "#17283a"
+
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{HEIGHT}" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" aria-labelledby="title desc">',
+        '<title id="title">GitHub contribution calendar for Protik Biswas</title>',
+        '<desc id="desc">Automatically refreshed heatmap and weekly trend based on the public GitHub contribution calendar.</desc>',
+        '<defs>',
+        '<linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">',
+        f'<stop offset="0" stop-color="{chart_line}" stop-opacity=".18"/>',
+        f'<stop offset="1" stop-color="{chart_line}" stop-opacity="0"/>',
+        '</linearGradient>',
+        '<filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">',
+        '<feGaussianBlur stdDeviation="3" result="blur"/>',
+        '<feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>',
+        '</filter>',
+        '</defs>',
+        f'<rect width="{WIDTH}" height="{HEIGHT}" rx="22" fill="{bg}" stroke="{border}"/>',
+        f'<path d="M22 86H1178" stroke="{border}"/>',
+        f'<text x="34" y="37" fill="{chart_line}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2.5">GITHUB CONTRIBUTIONS · LAST 12 MONTHS</text>',
+        f'<text x="34" y="61" fill="{body}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">Live from the public profile calendar · refreshed daily</text>',
+    ]
+
+    metrics = [
+        ("CONTRIBUTIONS", f"{total:,}"),
+        ("ACTIVE DAYS", f"{active:,}"),
+        ("LONGEST STREAK", f"{streak} days"),
+    ]
+    for i, (label, value) in enumerate(metrics):
+        x = 735 + i * 148
+        svg.extend([
+            f'<text x="{x}" y="30" fill="{muted}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="1.2">{label}</text>',
+            f'<text x="{x}" y="57" fill="{text_ink}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="750">{html.escape(value)}</text>',
+        ])
+
+    month_seen = set()
+    for index, item in enumerate(days):
+        x = GRID_X + (index // 7) * STEP
+        y = GRID_Y + (index % 7) * STEP
+        day = item["date"]
+        if day.day <= 7 and day.month not in month_seen:
+            month_seen.add(day.month)
+            month_label = day.strftime("%b").upper()
+            svg.append(
+                f'<text x="{x}" y="104" fill="{muted}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" letter-spacing=".6">{month_label}</text>'
+            )
+        fill = palette[level(item["count"])]
+        label = f'{item["count"]} contribution{"s" if item["count"] != 1 else ""} on {day.strftime("%b")} {day.day}, {day.year}'
+        svg.append(
+            f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="3" fill="{fill}"><title>{html.escape(label)}</title></rect>'
+        )
+
+    max_week = max(weeks) if weeks else 0
+    points = []
+    for index, count in enumerate(weeks):
+        x = GRAPH_X + index * (GRAPH_W / max(1, len(weeks) - 1))
+        y = GRAPH_Y + GRAPH_H - (count / max(1, max_week)) * (GRAPH_H - 8)
+        points.append((x, y))
+    path = "M " + " L ".join(f"{x:.1f} {y:.1f}" for x, y in points)
+    area = path + f" L {GRAPH_X + GRAPH_W:.1f} {GRAPH_Y + GRAPH_H:.1f} L {GRAPH_X:.1f} {GRAPH_Y + GRAPH_H:.1f} Z"
+    svg.extend([
+        f'<text x="{GRAPH_X}" y="99" fill="{body}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1.5">WEEKLY PACE</text>',
+        f'<path d="M{GRAPH_X} {GRAPH_Y + GRAPH_H}H{GRAPH_X + GRAPH_W}" stroke="{grid_line}" stroke-width="1"/>',
+        f'<path d="{area}" fill="url(#wash)"/>',
+        f'<path d="{path}" fill="none" stroke="{chart_line}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
+        f'<circle r="4" fill="{chart_line}" filter="url(#softGlow)"><animateMotion dur="7s" repeatCount="indefinite" path="{path[2:]}"/></circle>',
+        f'<text x="{GRAPH_X}" y="246" fill="{muted}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">weekly contributions · peak {max_week}</text>',
+    ])
+
+    legend_y = 270
+    svg.append(f'<text x="34" y="{legend_y + 9}" fill="{body}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">Less</text>')
+    for index, color in enumerate(palette):
+        svg.append(f'<rect x="{68 + index * 17}" y="{legend_y}" width="12" height="12" rx="3" fill="{color}"/>')
+    svg.append(f'<text x="160" y="{legend_y + 9}" fill="{body}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">More</text>')
+    svg.append(f'<text x="925" y="278" fill="{muted}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">Counts follow the profile calendar shown by GitHub.</text>')
+    svg.append('</svg>')
+    return "\n".join(svg)
+
+
+def main() -> int:
+    calendar = get_calendar()
+    for theme in ("dark", "light"):
+        filename = f"research-activity-{theme}.svg"
+        with open(filename, "w", encoding="utf-8", newline="\n") as output:
+            output.write(render(calendar, theme))
+            output.write("\n")
+        print(f"Updated {filename}")
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except Exception as error:
+        print(f"Could not update the activity cards: {error}", file=sys.stderr)
+        raise
