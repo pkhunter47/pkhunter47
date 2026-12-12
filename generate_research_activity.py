@@ -159,8 +159,8 @@ def render(calendar: dict, theme: str) -> str:
         '</defs>',
         f'<rect width="{WIDTH}" height="{HEIGHT}" rx="22" fill="{bg}" stroke="{border}"/>',
         f'<path d="M22 86H1178" stroke="{border}"/>',
-        f'<text x="34" y="37" fill="{chart_line}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2.5">GITHUB CONTRIBUTIONS · LAST 12 MONTHS</text>',
-        f'<text x="34" y="61" fill="{body}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">Live from the public profile calendar · refreshed daily</text>',
+        f'<text x="34" y="37" fill="{chart_line}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2.5">PUBLIC GITHUB CONTRIBUTIONS · LAST 12 MONTHS</text>',
+        f'<text x="34" y="61" fill="{body}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">Python-generated · refreshed daily from GitHub's public API</text>',
     ]
 
     metrics = [
@@ -214,7 +214,7 @@ def render(calendar: dict, theme: str) -> str:
     for index, color in enumerate(palette):
         svg.append(f'<rect x="{68 + index * 17}" y="{legend_y}" width="12" height="12" rx="3" fill="{color}"/>')
     svg.append(f'<text x="160" y="{legend_y + 9}" fill="{body}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">More</text>')
-    svg.append(f'<text x="925" y="278" fill="{muted}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">Counts follow the profile calendar shown by GitHub.</text>')
+    svg.append(f'<text x="925" y="278" fill="{muted}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">Public-only view; private-repository activity may not appear.</text>')
     svg.append('</svg>')
     return "\n".join(svg)
 
