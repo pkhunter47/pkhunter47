@@ -375,7 +375,9 @@ def render_activity_gif(calendar: dict, theme: str) -> Image.Image:
                 continue
         return ImageFont.load_default()
 
-    def rgb(color: str):
+    def rgb(color):
+        if isinstance(color, tuple):
+            return color
         value = color.lstrip("#")
         return tuple(int(value[i:i + 2], 16) for i in (0, 2, 4))
 
