@@ -180,8 +180,8 @@ def render(calendar: dict, theme: str) -> str:
         x = GRID_X + (index // 7) * STEP
         y = GRID_Y + (index % 7) * STEP
         day = item["date"]
-        if day.day <= 7 and day.month not in month_seen:
-            month_seen.add(day.month)
+        if day.day <= 7 and (day.year, day.month) not in month_seen:
+            month_seen.add((day.year, day.month))
             month_label = day.strftime("%b").upper()
             svg.append(
                 f'<text x="{x}" y="104" fill="{muted}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" letter-spacing=".6">{month_label}</text>'
@@ -205,7 +205,7 @@ def render(calendar: dict, theme: str) -> str:
         f'<path d="M{GRAPH_X} {GRAPH_Y + GRAPH_H}H{GRAPH_X + GRAPH_W}" stroke="{grid_line}" stroke-width="1"/>',
         f'<path d="{area}" fill="url(#wash)"/>',
         f'<path d="{path}" fill="none" stroke="{chart_line}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
-        f'<circle r="4" fill="{chart_line}" filter="url(#softGlow)"><animateMotion dur="7s" repeatCount="indefinite" path="{path[2:]}"/></circle>',
+        f'<circle r="4" fill="{chart_line}" filter="url(#softGlow)"><animateMotion dur="7s" repeatCount="indefinite" path="{path}"/></circle>',
         f'<text x="{GRAPH_X}" y="246" fill="{muted}" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">weekly contributions · peak {max_week}</text>',
     ])
 
