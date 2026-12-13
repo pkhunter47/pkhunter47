@@ -11,11 +11,11 @@
 <path d="M402 78V184M798 78V184" stroke="#d8e1e8"/>
 <circle cx="600" cy="101" r="31" fill="none" stroke="#0b8ea6" stroke-width="2.5" stroke-opacity=".45"><animate attributeName="r" values="29;33;29" dur="3s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".25;.9;.25" dur="3s" repeatCount="indefinite"/></circle>
 <g transform="translate(600 101)"><circle cx="31" cy="0" r="3" fill="#0b8ea6"><animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="6s" repeatCount="indefinite"/></circle></g>
-<text x="200" y="111" text-anchor="middle" fill="#08765f" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="800">208</text>
+<text x="200" y="111" text-anchor="middle" fill="#08765f" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="800">251</text>
 <text x="200" y="145" text-anchor="middle" fill="#152535" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">PUBLIC CONTRIBUTIONS</text>
 <text x="200" y="171" text-anchor="middle" fill="#596d7d" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Since Dec 18, 2023</text>
 <circle cx="200" cy="187" r="2.5" fill="#08765f"><animate attributeName="opacity" values=".35;1;.35" dur="2.6s" repeatCount="indefinite"/></circle>
-<text x="600" y="111" text-anchor="middle" fill="#0b8ea6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="800">1</text>
+<text x="600" y="111" text-anchor="middle" fill="#0b8ea6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="800">2</text>
 <text x="600" y="145" text-anchor="middle" fill="#152535" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">CURRENT STREAK</text>
 <text x="600" y="171" text-anchor="middle" fill="#596d7d" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">consecutive days</text>
 <circle cx="600" cy="187" r="2.5" fill="#0b8ea6"><animate attributeName="opacity" values=".35;1;.35" dur="2.6s" repeatCount="indefinite"/></circle>
