@@ -22,394 +22,394 @@
 <text x="34" y="37" fill="#058b78" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2.5">PUBLIC GITHUB CONTRIBUTIONS · LAST 12 MONTHS</text>
 <text x="34" y="61" fill="#596d7d" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">Python-generated · refreshed daily from GitHub public API</text>
 <text x="735" y="30" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="1.2">CONTRIBUTIONS</text>
-<text x="735" y="57" fill="#17283a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="750">180</text>
+<text x="735" y="57" fill="#17283a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="750">177</text>
 <text x="883" y="30" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="1.2">ACTIVE DAYS</text>
-<text x="883" y="57" fill="#17283a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="750">27</text>
+<text x="883" y="57" fill="#17283a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="750">26</text>
 <text x="1031" y="30" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="1.2">LONGEST STREAK</text>
 <text x="1031" y="57" fill="#17283a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="750">3 days</text>
-<rect x="34" y="116" width="12" height="12" rx="3" fill="#77d2b8"><title>3 contributions on Dec 17, 2025</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="0.00s" repeatCount="indefinite"/></rect>
-<rect x="34" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 18, 2025</title></rect>
-<rect x="34" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 19, 2025</title></rect>
-<rect x="34" y="164" width="12" height="12" rx="3" fill="#77d2b8"><title>3 contributions on Dec 20, 2025</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="0.57s" repeatCount="indefinite"/></rect>
-<rect x="34" y="180" width="12" height="12" rx="3" fill="#c7eee3"><title>1 contribution on Dec 21, 2025</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="0.76s" repeatCount="indefinite"/></rect>
-<rect x="34" y="196" width="12" height="12" rx="3" fill="#c7eee3"><title>1 contribution on Dec 22, 2025</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="0.95s" repeatCount="indefinite"/></rect>
-<rect x="34" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 23, 2025</title></rect>
-<rect x="50" y="116" width="12" height="12" rx="3" fill="#c7eee3"><title>1 contribution on Dec 24, 2025</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="1.33s" repeatCount="indefinite"/></rect>
-<rect x="50" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 25, 2025</title></rect>
-<rect x="50" y="148" width="12" height="12" rx="3" fill="#c7eee3"><title>2 contributions on Dec 26, 2025</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="1.71s" repeatCount="indefinite"/></rect>
-<rect x="50" y="164" width="12" height="12" rx="3" fill="#c7eee3"><title>2 contributions on Dec 27, 2025</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="1.90s" repeatCount="indefinite"/></rect>
-<rect x="50" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 28, 2025</title></rect>
-<rect x="50" y="196" width="12" height="12" rx="3" fill="#c7eee3"><title>1 contribution on Dec 29, 2025</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="2.28s" repeatCount="indefinite"/></rect>
-<rect x="50" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 30, 2025</title></rect>
-<rect x="66" y="116" width="12" height="12" rx="3" fill="#77d2b8"><title>5 contributions on Dec 31, 2025</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="2.66s" repeatCount="indefinite"/></rect>
+<rect x="34" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 18, 2025</title></rect>
+<rect x="34" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 19, 2025</title></rect>
+<rect x="34" y="148" width="12" height="12" rx="3" fill="#77d2b8"><title>3 contributions on Dec 20, 2025</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="0.38s" repeatCount="indefinite"/></rect>
+<rect x="34" y="164" width="12" height="12" rx="3" fill="#c7eee3"><title>1 contribution on Dec 21, 2025</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="0.57s" repeatCount="indefinite"/></rect>
+<rect x="34" y="180" width="12" height="12" rx="3" fill="#c7eee3"><title>1 contribution on Dec 22, 2025</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="0.76s" repeatCount="indefinite"/></rect>
+<rect x="34" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 23, 2025</title></rect>
+<rect x="34" y="212" width="12" height="12" rx="3" fill="#c7eee3"><title>1 contribution on Dec 24, 2025</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="1.14s" repeatCount="indefinite"/></rect>
+<rect x="50" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 25, 2025</title></rect>
+<rect x="50" y="132" width="12" height="12" rx="3" fill="#c7eee3"><title>2 contributions on Dec 26, 2025</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="1.52s" repeatCount="indefinite"/></rect>
+<rect x="50" y="148" width="12" height="12" rx="3" fill="#c7eee3"><title>2 contributions on Dec 27, 2025</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="1.71s" repeatCount="indefinite"/></rect>
+<rect x="50" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 28, 2025</title></rect>
+<rect x="50" y="180" width="12" height="12" rx="3" fill="#c7eee3"><title>1 contribution on Dec 29, 2025</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="2.09s" repeatCount="indefinite"/></rect>
+<rect x="50" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 30, 2025</title></rect>
+<rect x="50" y="212" width="12" height="12" rx="3" fill="#77d2b8"><title>5 contributions on Dec 31, 2025</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="2.47s" repeatCount="indefinite"/></rect>
 <text x="66" y="104" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" letter-spacing=".6">JAN</text>
-<rect x="66" y="132" width="12" height="12" rx="3" fill="#2aa98d"><title>6 contributions on Jan 1, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="2.85s" repeatCount="indefinite"/></rect>
-<rect x="66" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 2, 2026</title></rect>
-<rect x="66" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 3, 2026</title></rect>
-<rect x="66" y="180" width="12" height="12" rx="3" fill="#c7eee3"><title>1 contribution on Jan 4, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="0.19s" repeatCount="indefinite"/></rect>
-<rect x="66" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 5, 2026</title></rect>
-<rect x="66" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 6, 2026</title></rect>
-<rect x="82" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 7, 2026</title></rect>
-<rect x="82" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 8, 2026</title></rect>
-<rect x="82" y="148" width="12" height="12" rx="3" fill="#c7eee3"><title>2 contributions on Jan 9, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="1.14s" repeatCount="indefinite"/></rect>
-<rect x="82" y="164" width="12" height="12" rx="3" fill="#c7eee3"><title>2 contributions on Jan 10, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="1.33s" repeatCount="indefinite"/></rect>
-<rect x="82" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 11, 2026</title></rect>
-<rect x="82" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 12, 2026</title></rect>
-<rect x="82" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 13, 2026</title></rect>
-<rect x="98" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 14, 2026</title></rect>
-<rect x="98" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 15, 2026</title></rect>
-<rect x="98" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 16, 2026</title></rect>
-<rect x="98" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 17, 2026</title></rect>
-<rect x="98" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 18, 2026</title></rect>
-<rect x="98" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 19, 2026</title></rect>
-<rect x="98" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 20, 2026</title></rect>
-<rect x="114" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 21, 2026</title></rect>
-<rect x="114" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 22, 2026</title></rect>
-<rect x="114" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 23, 2026</title></rect>
-<rect x="114" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 24, 2026</title></rect>
-<rect x="114" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 25, 2026</title></rect>
-<rect x="114" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 26, 2026</title></rect>
-<rect x="114" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 27, 2026</title></rect>
-<rect x="130" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 28, 2026</title></rect>
-<rect x="130" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 29, 2026</title></rect>
-<rect x="130" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 30, 2026</title></rect>
-<rect x="130" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 31, 2026</title></rect>
+<rect x="66" y="116" width="12" height="12" rx="3" fill="#2aa98d"><title>6 contributions on Jan 1, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="2.66s" repeatCount="indefinite"/></rect>
+<rect x="66" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 2, 2026</title></rect>
+<rect x="66" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 3, 2026</title></rect>
+<rect x="66" y="164" width="12" height="12" rx="3" fill="#c7eee3"><title>1 contribution on Jan 4, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="0.00s" repeatCount="indefinite"/></rect>
+<rect x="66" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 5, 2026</title></rect>
+<rect x="66" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 6, 2026</title></rect>
+<rect x="66" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 7, 2026</title></rect>
+<rect x="82" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 8, 2026</title></rect>
+<rect x="82" y="132" width="12" height="12" rx="3" fill="#c7eee3"><title>2 contributions on Jan 9, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="0.95s" repeatCount="indefinite"/></rect>
+<rect x="82" y="148" width="12" height="12" rx="3" fill="#c7eee3"><title>2 contributions on Jan 10, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="1.14s" repeatCount="indefinite"/></rect>
+<rect x="82" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 11, 2026</title></rect>
+<rect x="82" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 12, 2026</title></rect>
+<rect x="82" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 13, 2026</title></rect>
+<rect x="82" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 14, 2026</title></rect>
+<rect x="98" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 15, 2026</title></rect>
+<rect x="98" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 16, 2026</title></rect>
+<rect x="98" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 17, 2026</title></rect>
+<rect x="98" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 18, 2026</title></rect>
+<rect x="98" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 19, 2026</title></rect>
+<rect x="98" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 20, 2026</title></rect>
+<rect x="98" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 21, 2026</title></rect>
+<rect x="114" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 22, 2026</title></rect>
+<rect x="114" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 23, 2026</title></rect>
+<rect x="114" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 24, 2026</title></rect>
+<rect x="114" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 25, 2026</title></rect>
+<rect x="114" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 26, 2026</title></rect>
+<rect x="114" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 27, 2026</title></rect>
+<rect x="114" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 28, 2026</title></rect>
+<rect x="130" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 29, 2026</title></rect>
+<rect x="130" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 30, 2026</title></rect>
+<rect x="130" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jan 31, 2026</title></rect>
 <text x="130" y="104" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" letter-spacing=".6">FEB</text>
-<rect x="130" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 1, 2026</title></rect>
-<rect x="130" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 2, 2026</title></rect>
-<rect x="130" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 3, 2026</title></rect>
-<rect x="146" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 4, 2026</title></rect>
-<rect x="146" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 5, 2026</title></rect>
-<rect x="146" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 6, 2026</title></rect>
-<rect x="146" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 7, 2026</title></rect>
-<rect x="146" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 8, 2026</title></rect>
-<rect x="146" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 9, 2026</title></rect>
-<rect x="146" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 10, 2026</title></rect>
-<rect x="162" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 11, 2026</title></rect>
-<rect x="162" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 12, 2026</title></rect>
-<rect x="162" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 13, 2026</title></rect>
-<rect x="162" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 14, 2026</title></rect>
-<rect x="162" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 15, 2026</title></rect>
-<rect x="162" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 16, 2026</title></rect>
-<rect x="162" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 17, 2026</title></rect>
-<rect x="178" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 18, 2026</title></rect>
-<rect x="178" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 19, 2026</title></rect>
-<rect x="178" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 20, 2026</title></rect>
-<rect x="178" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 21, 2026</title></rect>
-<rect x="178" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 22, 2026</title></rect>
-<rect x="178" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 23, 2026</title></rect>
-<rect x="178" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 24, 2026</title></rect>
-<rect x="194" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 25, 2026</title></rect>
-<rect x="194" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 26, 2026</title></rect>
-<rect x="194" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 27, 2026</title></rect>
-<rect x="194" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 28, 2026</title></rect>
+<rect x="130" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 1, 2026</title></rect>
+<rect x="130" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 2, 2026</title></rect>
+<rect x="130" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 3, 2026</title></rect>
+<rect x="130" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 4, 2026</title></rect>
+<rect x="146" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 5, 2026</title></rect>
+<rect x="146" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 6, 2026</title></rect>
+<rect x="146" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 7, 2026</title></rect>
+<rect x="146" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 8, 2026</title></rect>
+<rect x="146" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 9, 2026</title></rect>
+<rect x="146" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 10, 2026</title></rect>
+<rect x="146" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 11, 2026</title></rect>
+<rect x="162" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 12, 2026</title></rect>
+<rect x="162" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 13, 2026</title></rect>
+<rect x="162" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 14, 2026</title></rect>
+<rect x="162" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 15, 2026</title></rect>
+<rect x="162" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 16, 2026</title></rect>
+<rect x="162" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 17, 2026</title></rect>
+<rect x="162" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 18, 2026</title></rect>
+<rect x="178" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 19, 2026</title></rect>
+<rect x="178" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 20, 2026</title></rect>
+<rect x="178" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 21, 2026</title></rect>
+<rect x="178" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 22, 2026</title></rect>
+<rect x="178" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 23, 2026</title></rect>
+<rect x="178" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 24, 2026</title></rect>
+<rect x="178" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 25, 2026</title></rect>
+<rect x="194" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 26, 2026</title></rect>
+<rect x="194" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 27, 2026</title></rect>
+<rect x="194" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Feb 28, 2026</title></rect>
 <text x="194" y="104" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" letter-spacing=".6">MAR</text>
-<rect x="194" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 1, 2026</title></rect>
-<rect x="194" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 2, 2026</title></rect>
-<rect x="194" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 3, 2026</title></rect>
-<rect x="210" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 4, 2026</title></rect>
-<rect x="210" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 5, 2026</title></rect>
-<rect x="210" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 6, 2026</title></rect>
-<rect x="210" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 7, 2026</title></rect>
-<rect x="210" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 8, 2026</title></rect>
-<rect x="210" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 9, 2026</title></rect>
-<rect x="210" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 10, 2026</title></rect>
-<rect x="226" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 11, 2026</title></rect>
-<rect x="226" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 12, 2026</title></rect>
-<rect x="226" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 13, 2026</title></rect>
-<rect x="226" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 14, 2026</title></rect>
-<rect x="226" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 15, 2026</title></rect>
-<rect x="226" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 16, 2026</title></rect>
-<rect x="226" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 17, 2026</title></rect>
-<rect x="242" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 18, 2026</title></rect>
-<rect x="242" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 19, 2026</title></rect>
-<rect x="242" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 20, 2026</title></rect>
-<rect x="242" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 21, 2026</title></rect>
-<rect x="242" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 22, 2026</title></rect>
-<rect x="242" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 23, 2026</title></rect>
-<rect x="242" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 24, 2026</title></rect>
-<rect x="258" y="116" width="12" height="12" rx="3" fill="#c7eee3"><title>2 contributions on Mar 25, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="2.47s" repeatCount="indefinite"/></rect>
-<rect x="258" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 26, 2026</title></rect>
-<rect x="258" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 27, 2026</title></rect>
-<rect x="258" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 28, 2026</title></rect>
-<rect x="258" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 29, 2026</title></rect>
-<rect x="258" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 30, 2026</title></rect>
-<rect x="258" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 31, 2026</title></rect>
-<text x="274" y="104" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" letter-spacing=".6">APR</text>
-<rect x="274" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 1, 2026</title></rect>
-<rect x="274" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 2, 2026</title></rect>
-<rect x="274" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 3, 2026</title></rect>
-<rect x="274" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 4, 2026</title></rect>
-<rect x="274" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 5, 2026</title></rect>
-<rect x="274" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 6, 2026</title></rect>
-<rect x="274" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 7, 2026</title></rect>
-<rect x="290" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 8, 2026</title></rect>
-<rect x="290" y="132" width="12" height="12" rx="3" fill="#c7eee3"><title>2 contributions on Apr 9, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="2.09s" repeatCount="indefinite"/></rect>
-<rect x="290" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 10, 2026</title></rect>
-<rect x="290" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 11, 2026</title></rect>
-<rect x="290" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 12, 2026</title></rect>
-<rect x="290" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 13, 2026</title></rect>
-<rect x="290" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 14, 2026</title></rect>
-<rect x="306" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 15, 2026</title></rect>
-<rect x="306" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 16, 2026</title></rect>
-<rect x="306" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 17, 2026</title></rect>
-<rect x="306" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 18, 2026</title></rect>
-<rect x="306" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 19, 2026</title></rect>
-<rect x="306" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 20, 2026</title></rect>
-<rect x="306" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 21, 2026</title></rect>
-<rect x="322" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 22, 2026</title></rect>
-<rect x="322" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 23, 2026</title></rect>
-<rect x="322" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 24, 2026</title></rect>
-<rect x="322" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 25, 2026</title></rect>
-<rect x="322" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 26, 2026</title></rect>
-<rect x="322" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 27, 2026</title></rect>
-<rect x="322" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 28, 2026</title></rect>
-<rect x="338" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 29, 2026</title></rect>
-<rect x="338" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 30, 2026</title></rect>
+<rect x="194" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 1, 2026</title></rect>
+<rect x="194" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 2, 2026</title></rect>
+<rect x="194" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 3, 2026</title></rect>
+<rect x="194" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 4, 2026</title></rect>
+<rect x="210" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 5, 2026</title></rect>
+<rect x="210" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 6, 2026</title></rect>
+<rect x="210" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 7, 2026</title></rect>
+<rect x="210" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 8, 2026</title></rect>
+<rect x="210" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 9, 2026</title></rect>
+<rect x="210" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 10, 2026</title></rect>
+<rect x="210" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 11, 2026</title></rect>
+<rect x="226" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 12, 2026</title></rect>
+<rect x="226" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 13, 2026</title></rect>
+<rect x="226" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 14, 2026</title></rect>
+<rect x="226" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 15, 2026</title></rect>
+<rect x="226" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 16, 2026</title></rect>
+<rect x="226" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 17, 2026</title></rect>
+<rect x="226" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 18, 2026</title></rect>
+<rect x="242" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 19, 2026</title></rect>
+<rect x="242" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 20, 2026</title></rect>
+<rect x="242" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 21, 2026</title></rect>
+<rect x="242" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 22, 2026</title></rect>
+<rect x="242" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 23, 2026</title></rect>
+<rect x="242" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 24, 2026</title></rect>
+<rect x="242" y="212" width="12" height="12" rx="3" fill="#c7eee3"><title>2 contributions on Mar 25, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="2.28s" repeatCount="indefinite"/></rect>
+<rect x="258" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 26, 2026</title></rect>
+<rect x="258" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 27, 2026</title></rect>
+<rect x="258" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 28, 2026</title></rect>
+<rect x="258" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 29, 2026</title></rect>
+<rect x="258" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 30, 2026</title></rect>
+<rect x="258" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Mar 31, 2026</title></rect>
+<text x="258" y="104" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" letter-spacing=".6">APR</text>
+<rect x="258" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 1, 2026</title></rect>
+<rect x="274" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 2, 2026</title></rect>
+<rect x="274" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 3, 2026</title></rect>
+<rect x="274" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 4, 2026</title></rect>
+<rect x="274" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 5, 2026</title></rect>
+<rect x="274" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 6, 2026</title></rect>
+<rect x="274" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 7, 2026</title></rect>
+<rect x="274" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 8, 2026</title></rect>
+<rect x="290" y="116" width="12" height="12" rx="3" fill="#c7eee3"><title>2 contributions on Apr 9, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="1.90s" repeatCount="indefinite"/></rect>
+<rect x="290" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 10, 2026</title></rect>
+<rect x="290" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 11, 2026</title></rect>
+<rect x="290" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 12, 2026</title></rect>
+<rect x="290" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 13, 2026</title></rect>
+<rect x="290" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 14, 2026</title></rect>
+<rect x="290" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 15, 2026</title></rect>
+<rect x="306" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 16, 2026</title></rect>
+<rect x="306" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 17, 2026</title></rect>
+<rect x="306" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 18, 2026</title></rect>
+<rect x="306" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 19, 2026</title></rect>
+<rect x="306" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 20, 2026</title></rect>
+<rect x="306" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 21, 2026</title></rect>
+<rect x="306" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 22, 2026</title></rect>
+<rect x="322" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 23, 2026</title></rect>
+<rect x="322" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 24, 2026</title></rect>
+<rect x="322" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 25, 2026</title></rect>
+<rect x="322" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 26, 2026</title></rect>
+<rect x="322" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 27, 2026</title></rect>
+<rect x="322" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 28, 2026</title></rect>
+<rect x="322" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 29, 2026</title></rect>
+<rect x="338" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Apr 30, 2026</title></rect>
 <text x="338" y="104" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" letter-spacing=".6">MAY</text>
-<rect x="338" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 1, 2026</title></rect>
-<rect x="338" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 2, 2026</title></rect>
-<rect x="338" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 3, 2026</title></rect>
-<rect x="338" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 4, 2026</title></rect>
-<rect x="338" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 5, 2026</title></rect>
-<rect x="354" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 6, 2026</title></rect>
-<rect x="354" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 7, 2026</title></rect>
-<rect x="354" y="148" width="12" height="12" rx="3" fill="#77d2b8"><title>3 contributions on May 8, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="1.14s" repeatCount="indefinite"/></rect>
-<rect x="354" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 9, 2026</title></rect>
-<rect x="354" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 10, 2026</title></rect>
-<rect x="354" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 11, 2026</title></rect>
-<rect x="354" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 12, 2026</title></rect>
-<rect x="370" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 13, 2026</title></rect>
-<rect x="370" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 14, 2026</title></rect>
-<rect x="370" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 15, 2026</title></rect>
-<rect x="370" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 16, 2026</title></rect>
-<rect x="370" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 17, 2026</title></rect>
-<rect x="370" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 18, 2026</title></rect>
-<rect x="370" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 19, 2026</title></rect>
-<rect x="386" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 20, 2026</title></rect>
-<rect x="386" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 21, 2026</title></rect>
-<rect x="386" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 22, 2026</title></rect>
-<rect x="386" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 23, 2026</title></rect>
-<rect x="386" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 24, 2026</title></rect>
-<rect x="386" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 25, 2026</title></rect>
-<rect x="386" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 26, 2026</title></rect>
-<rect x="402" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 27, 2026</title></rect>
-<rect x="402" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 28, 2026</title></rect>
-<rect x="402" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 29, 2026</title></rect>
-<rect x="402" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 30, 2026</title></rect>
-<rect x="402" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 31, 2026</title></rect>
+<rect x="338" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 1, 2026</title></rect>
+<rect x="338" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 2, 2026</title></rect>
+<rect x="338" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 3, 2026</title></rect>
+<rect x="338" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 4, 2026</title></rect>
+<rect x="338" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 5, 2026</title></rect>
+<rect x="338" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 6, 2026</title></rect>
+<rect x="354" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 7, 2026</title></rect>
+<rect x="354" y="132" width="12" height="12" rx="3" fill="#77d2b8"><title>3 contributions on May 8, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="0.95s" repeatCount="indefinite"/></rect>
+<rect x="354" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 9, 2026</title></rect>
+<rect x="354" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 10, 2026</title></rect>
+<rect x="354" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 11, 2026</title></rect>
+<rect x="354" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 12, 2026</title></rect>
+<rect x="354" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 13, 2026</title></rect>
+<rect x="370" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 14, 2026</title></rect>
+<rect x="370" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 15, 2026</title></rect>
+<rect x="370" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 16, 2026</title></rect>
+<rect x="370" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 17, 2026</title></rect>
+<rect x="370" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 18, 2026</title></rect>
+<rect x="370" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 19, 2026</title></rect>
+<rect x="370" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 20, 2026</title></rect>
+<rect x="386" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 21, 2026</title></rect>
+<rect x="386" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 22, 2026</title></rect>
+<rect x="386" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 23, 2026</title></rect>
+<rect x="386" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 24, 2026</title></rect>
+<rect x="386" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 25, 2026</title></rect>
+<rect x="386" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 26, 2026</title></rect>
+<rect x="386" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 27, 2026</title></rect>
+<rect x="402" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 28, 2026</title></rect>
+<rect x="402" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 29, 2026</title></rect>
+<rect x="402" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 30, 2026</title></rect>
+<rect x="402" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on May 31, 2026</title></rect>
 <text x="402" y="104" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" letter-spacing=".6">JUN</text>
-<rect x="402" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 1, 2026</title></rect>
-<rect x="402" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 2, 2026</title></rect>
-<rect x="418" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 3, 2026</title></rect>
-<rect x="418" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 4, 2026</title></rect>
-<rect x="418" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 5, 2026</title></rect>
-<rect x="418" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 6, 2026</title></rect>
-<rect x="418" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 7, 2026</title></rect>
-<rect x="418" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 8, 2026</title></rect>
-<rect x="418" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 9, 2026</title></rect>
-<rect x="434" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 10, 2026</title></rect>
-<rect x="434" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 11, 2026</title></rect>
-<rect x="434" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 12, 2026</title></rect>
-<rect x="434" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 13, 2026</title></rect>
-<rect x="434" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 14, 2026</title></rect>
-<rect x="434" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 15, 2026</title></rect>
-<rect x="434" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 16, 2026</title></rect>
-<rect x="450" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 17, 2026</title></rect>
-<rect x="450" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 18, 2026</title></rect>
-<rect x="450" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 19, 2026</title></rect>
-<rect x="450" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 20, 2026</title></rect>
-<rect x="450" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 21, 2026</title></rect>
-<rect x="450" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 22, 2026</title></rect>
-<rect x="450" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 23, 2026</title></rect>
-<rect x="466" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 24, 2026</title></rect>
-<rect x="466" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 25, 2026</title></rect>
-<rect x="466" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 26, 2026</title></rect>
-<rect x="466" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 27, 2026</title></rect>
-<rect x="466" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 28, 2026</title></rect>
-<rect x="466" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 29, 2026</title></rect>
-<rect x="466" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 30, 2026</title></rect>
-<text x="482" y="104" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" letter-spacing=".6">JUL</text>
-<rect x="482" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 1, 2026</title></rect>
-<rect x="482" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 2, 2026</title></rect>
-<rect x="482" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 3, 2026</title></rect>
-<rect x="482" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 4, 2026</title></rect>
-<rect x="482" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 5, 2026</title></rect>
-<rect x="482" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 6, 2026</title></rect>
-<rect x="482" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 7, 2026</title></rect>
-<rect x="498" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 8, 2026</title></rect>
-<rect x="498" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 9, 2026</title></rect>
-<rect x="498" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 10, 2026</title></rect>
-<rect x="498" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 11, 2026</title></rect>
-<rect x="498" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 12, 2026</title></rect>
-<rect x="498" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 13, 2026</title></rect>
-<rect x="498" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 14, 2026</title></rect>
-<rect x="514" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 15, 2026</title></rect>
-<rect x="514" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 16, 2026</title></rect>
-<rect x="514" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 17, 2026</title></rect>
-<rect x="514" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 18, 2026</title></rect>
-<rect x="514" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 19, 2026</title></rect>
-<rect x="514" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 20, 2026</title></rect>
-<rect x="514" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 21, 2026</title></rect>
-<rect x="530" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 22, 2026</title></rect>
-<rect x="530" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 23, 2026</title></rect>
-<rect x="530" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 24, 2026</title></rect>
-<rect x="530" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 25, 2026</title></rect>
-<rect x="530" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 26, 2026</title></rect>
-<rect x="530" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 27, 2026</title></rect>
-<rect x="530" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 28, 2026</title></rect>
-<rect x="546" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 29, 2026</title></rect>
-<rect x="546" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 30, 2026</title></rect>
-<rect x="546" y="148" width="12" height="12" rx="3" fill="#c7eee3"><title>1 contribution on Jul 31, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="0.95s" repeatCount="indefinite"/></rect>
+<rect x="402" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 1, 2026</title></rect>
+<rect x="402" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 2, 2026</title></rect>
+<rect x="402" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 3, 2026</title></rect>
+<rect x="418" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 4, 2026</title></rect>
+<rect x="418" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 5, 2026</title></rect>
+<rect x="418" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 6, 2026</title></rect>
+<rect x="418" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 7, 2026</title></rect>
+<rect x="418" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 8, 2026</title></rect>
+<rect x="418" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 9, 2026</title></rect>
+<rect x="418" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 10, 2026</title></rect>
+<rect x="434" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 11, 2026</title></rect>
+<rect x="434" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 12, 2026</title></rect>
+<rect x="434" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 13, 2026</title></rect>
+<rect x="434" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 14, 2026</title></rect>
+<rect x="434" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 15, 2026</title></rect>
+<rect x="434" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 16, 2026</title></rect>
+<rect x="434" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 17, 2026</title></rect>
+<rect x="450" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 18, 2026</title></rect>
+<rect x="450" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 19, 2026</title></rect>
+<rect x="450" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 20, 2026</title></rect>
+<rect x="450" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 21, 2026</title></rect>
+<rect x="450" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 22, 2026</title></rect>
+<rect x="450" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 23, 2026</title></rect>
+<rect x="450" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 24, 2026</title></rect>
+<rect x="466" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 25, 2026</title></rect>
+<rect x="466" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 26, 2026</title></rect>
+<rect x="466" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 27, 2026</title></rect>
+<rect x="466" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 28, 2026</title></rect>
+<rect x="466" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 29, 2026</title></rect>
+<rect x="466" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jun 30, 2026</title></rect>
+<text x="466" y="104" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" letter-spacing=".6">JUL</text>
+<rect x="466" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 1, 2026</title></rect>
+<rect x="482" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 2, 2026</title></rect>
+<rect x="482" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 3, 2026</title></rect>
+<rect x="482" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 4, 2026</title></rect>
+<rect x="482" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 5, 2026</title></rect>
+<rect x="482" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 6, 2026</title></rect>
+<rect x="482" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 7, 2026</title></rect>
+<rect x="482" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 8, 2026</title></rect>
+<rect x="498" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 9, 2026</title></rect>
+<rect x="498" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 10, 2026</title></rect>
+<rect x="498" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 11, 2026</title></rect>
+<rect x="498" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 12, 2026</title></rect>
+<rect x="498" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 13, 2026</title></rect>
+<rect x="498" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 14, 2026</title></rect>
+<rect x="498" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 15, 2026</title></rect>
+<rect x="514" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 16, 2026</title></rect>
+<rect x="514" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 17, 2026</title></rect>
+<rect x="514" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 18, 2026</title></rect>
+<rect x="514" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 19, 2026</title></rect>
+<rect x="514" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 20, 2026</title></rect>
+<rect x="514" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 21, 2026</title></rect>
+<rect x="514" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 22, 2026</title></rect>
+<rect x="530" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 23, 2026</title></rect>
+<rect x="530" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 24, 2026</title></rect>
+<rect x="530" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 25, 2026</title></rect>
+<rect x="530" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 26, 2026</title></rect>
+<rect x="530" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 27, 2026</title></rect>
+<rect x="530" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 28, 2026</title></rect>
+<rect x="530" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 29, 2026</title></rect>
+<rect x="546" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Jul 30, 2026</title></rect>
+<rect x="546" y="132" width="12" height="12" rx="3" fill="#c7eee3"><title>1 contribution on Jul 31, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="0.76s" repeatCount="indefinite"/></rect>
 <text x="546" y="104" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" letter-spacing=".6">AUG</text>
-<rect x="546" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 1, 2026</title></rect>
-<rect x="546" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 2, 2026</title></rect>
-<rect x="546" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 3, 2026</title></rect>
-<rect x="546" y="212" width="12" height="12" rx="3" fill="#c7eee3"><title>2 contributions on Aug 4, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="1.71s" repeatCount="indefinite"/></rect>
-<rect x="562" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 5, 2026</title></rect>
-<rect x="562" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 6, 2026</title></rect>
-<rect x="562" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 7, 2026</title></rect>
-<rect x="562" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 8, 2026</title></rect>
-<rect x="562" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 9, 2026</title></rect>
-<rect x="562" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 10, 2026</title></rect>
-<rect x="562" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 11, 2026</title></rect>
-<rect x="578" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 12, 2026</title></rect>
-<rect x="578" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 13, 2026</title></rect>
-<rect x="578" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 14, 2026</title></rect>
-<rect x="578" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 15, 2026</title></rect>
-<rect x="578" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 16, 2026</title></rect>
-<rect x="578" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 17, 2026</title></rect>
-<rect x="578" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 18, 2026</title></rect>
-<rect x="594" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 19, 2026</title></rect>
-<rect x="594" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 20, 2026</title></rect>
-<rect x="594" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 21, 2026</title></rect>
-<rect x="594" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 22, 2026</title></rect>
-<rect x="594" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 23, 2026</title></rect>
-<rect x="594" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 24, 2026</title></rect>
-<rect x="594" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 25, 2026</title></rect>
-<rect x="610" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 26, 2026</title></rect>
-<rect x="610" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 27, 2026</title></rect>
-<rect x="610" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 28, 2026</title></rect>
-<rect x="610" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 29, 2026</title></rect>
-<rect x="610" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 30, 2026</title></rect>
-<rect x="610" y="196" width="12" height="12" rx="3" fill="#c7eee3"><title>2 contributions on Aug 31, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="0.38s" repeatCount="indefinite"/></rect>
+<rect x="546" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 1, 2026</title></rect>
+<rect x="546" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 2, 2026</title></rect>
+<rect x="546" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 3, 2026</title></rect>
+<rect x="546" y="196" width="12" height="12" rx="3" fill="#c7eee3"><title>2 contributions on Aug 4, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="1.52s" repeatCount="indefinite"/></rect>
+<rect x="546" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 5, 2026</title></rect>
+<rect x="562" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 6, 2026</title></rect>
+<rect x="562" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 7, 2026</title></rect>
+<rect x="562" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 8, 2026</title></rect>
+<rect x="562" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 9, 2026</title></rect>
+<rect x="562" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 10, 2026</title></rect>
+<rect x="562" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 11, 2026</title></rect>
+<rect x="562" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 12, 2026</title></rect>
+<rect x="578" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 13, 2026</title></rect>
+<rect x="578" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 14, 2026</title></rect>
+<rect x="578" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 15, 2026</title></rect>
+<rect x="578" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 16, 2026</title></rect>
+<rect x="578" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 17, 2026</title></rect>
+<rect x="578" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 18, 2026</title></rect>
+<rect x="578" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 19, 2026</title></rect>
+<rect x="594" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 20, 2026</title></rect>
+<rect x="594" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 21, 2026</title></rect>
+<rect x="594" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 22, 2026</title></rect>
+<rect x="594" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 23, 2026</title></rect>
+<rect x="594" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 24, 2026</title></rect>
+<rect x="594" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 25, 2026</title></rect>
+<rect x="594" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 26, 2026</title></rect>
+<rect x="610" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 27, 2026</title></rect>
+<rect x="610" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 28, 2026</title></rect>
+<rect x="610" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 29, 2026</title></rect>
+<rect x="610" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Aug 30, 2026</title></rect>
+<rect x="610" y="180" width="12" height="12" rx="3" fill="#c7eee3"><title>2 contributions on Aug 31, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="0.19s" repeatCount="indefinite"/></rect>
 <text x="610" y="104" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" letter-spacing=".6">SEP</text>
-<rect x="610" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 1, 2026</title></rect>
-<rect x="626" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 2, 2026</title></rect>
-<rect x="626" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 3, 2026</title></rect>
-<rect x="626" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 4, 2026</title></rect>
-<rect x="626" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 5, 2026</title></rect>
-<rect x="626" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 6, 2026</title></rect>
-<rect x="626" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 7, 2026</title></rect>
-<rect x="626" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 8, 2026</title></rect>
-<rect x="642" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 9, 2026</title></rect>
-<rect x="642" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 10, 2026</title></rect>
-<rect x="642" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 11, 2026</title></rect>
-<rect x="642" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 12, 2026</title></rect>
-<rect x="642" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 13, 2026</title></rect>
-<rect x="642" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 14, 2026</title></rect>
-<rect x="642" y="212" width="12" height="12" rx="3" fill="#08765f"><title>30 contributions on Sep 15, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="0.00s" repeatCount="indefinite"/></rect>
-<rect x="658" y="116" width="12" height="12" rx="3" fill="#2aa98d"><title>6 contributions on Sep 16, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="0.19s" repeatCount="indefinite"/></rect>
-<rect x="658" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 17, 2026</title></rect>
-<rect x="658" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 18, 2026</title></rect>
-<rect x="658" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 19, 2026</title></rect>
-<rect x="658" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 20, 2026</title></rect>
-<rect x="658" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 21, 2026</title></rect>
-<rect x="658" y="212" width="12" height="12" rx="3" fill="#c7eee3"><title>1 contribution on Sep 22, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="1.33s" repeatCount="indefinite"/></rect>
-<rect x="674" y="116" width="12" height="12" rx="3" fill="#77d2b8"><title>5 contributions on Sep 23, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="1.52s" repeatCount="indefinite"/></rect>
-<rect x="674" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 24, 2026</title></rect>
-<rect x="674" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 25, 2026</title></rect>
-<rect x="674" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 26, 2026</title></rect>
-<rect x="674" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 27, 2026</title></rect>
-<rect x="674" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 28, 2026</title></rect>
-<rect x="674" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 29, 2026</title></rect>
-<rect x="690" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 30, 2026</title></rect>
+<rect x="610" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 1, 2026</title></rect>
+<rect x="610" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 2, 2026</title></rect>
+<rect x="626" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 3, 2026</title></rect>
+<rect x="626" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 4, 2026</title></rect>
+<rect x="626" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 5, 2026</title></rect>
+<rect x="626" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 6, 2026</title></rect>
+<rect x="626" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 7, 2026</title></rect>
+<rect x="626" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 8, 2026</title></rect>
+<rect x="626" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 9, 2026</title></rect>
+<rect x="642" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 10, 2026</title></rect>
+<rect x="642" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 11, 2026</title></rect>
+<rect x="642" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 12, 2026</title></rect>
+<rect x="642" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 13, 2026</title></rect>
+<rect x="642" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 14, 2026</title></rect>
+<rect x="642" y="196" width="12" height="12" rx="3" fill="#08765f"><title>30 contributions on Sep 15, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="3.04s" repeatCount="indefinite"/></rect>
+<rect x="642" y="212" width="12" height="12" rx="3" fill="#2aa98d"><title>6 contributions on Sep 16, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="0.00s" repeatCount="indefinite"/></rect>
+<rect x="658" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 17, 2026</title></rect>
+<rect x="658" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 18, 2026</title></rect>
+<rect x="658" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 19, 2026</title></rect>
+<rect x="658" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 20, 2026</title></rect>
+<rect x="658" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 21, 2026</title></rect>
+<rect x="658" y="196" width="12" height="12" rx="3" fill="#c7eee3"><title>1 contribution on Sep 22, 2026</title><animate attributeName="opacity" values="1;0.58;1" dur="3.2s" begin="1.14s" repeatCount="indefinite"/></rect>
+<rect x="658" y="212" width="12" height="12" rx="3" fill="#77d2b8"><title>5 contributions on Sep 23, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="1.33s" repeatCount="indefinite"/></rect>
+<rect x="674" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 24, 2026</title></rect>
+<rect x="674" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 25, 2026</title></rect>
+<rect x="674" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 26, 2026</title></rect>
+<rect x="674" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 27, 2026</title></rect>
+<rect x="674" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 28, 2026</title></rect>
+<rect x="674" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 29, 2026</title></rect>
+<rect x="674" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Sep 30, 2026</title></rect>
 <text x="690" y="104" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" letter-spacing=".6">OCT</text>
-<rect x="690" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 1, 2026</title></rect>
-<rect x="690" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 2, 2026</title></rect>
-<rect x="690" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 3, 2026</title></rect>
-<rect x="690" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 4, 2026</title></rect>
-<rect x="690" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 5, 2026</title></rect>
-<rect x="690" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 6, 2026</title></rect>
-<rect x="706" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 7, 2026</title></rect>
-<rect x="706" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 8, 2026</title></rect>
-<rect x="706" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 9, 2026</title></rect>
-<rect x="706" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 10, 2026</title></rect>
-<rect x="706" y="180" width="12" height="12" rx="3" fill="#08765f"><title>10 contributions on Oct 11, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="1.71s" repeatCount="indefinite"/></rect>
-<rect x="706" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 12, 2026</title></rect>
-<rect x="706" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 13, 2026</title></rect>
-<rect x="722" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 14, 2026</title></rect>
-<rect x="722" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 15, 2026</title></rect>
-<rect x="722" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 16, 2026</title></rect>
-<rect x="722" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 17, 2026</title></rect>
-<rect x="722" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 18, 2026</title></rect>
-<rect x="722" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 19, 2026</title></rect>
-<rect x="722" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 20, 2026</title></rect>
-<rect x="738" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 21, 2026</title></rect>
-<rect x="738" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 22, 2026</title></rect>
-<rect x="738" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 23, 2026</title></rect>
-<rect x="738" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 24, 2026</title></rect>
-<rect x="738" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 25, 2026</title></rect>
-<rect x="738" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 26, 2026</title></rect>
-<rect x="738" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 27, 2026</title></rect>
-<rect x="754" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 28, 2026</title></rect>
-<rect x="754" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 29, 2026</title></rect>
-<rect x="754" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 30, 2026</title></rect>
-<rect x="754" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 31, 2026</title></rect>
+<rect x="690" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 1, 2026</title></rect>
+<rect x="690" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 2, 2026</title></rect>
+<rect x="690" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 3, 2026</title></rect>
+<rect x="690" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 4, 2026</title></rect>
+<rect x="690" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 5, 2026</title></rect>
+<rect x="690" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 6, 2026</title></rect>
+<rect x="690" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 7, 2026</title></rect>
+<rect x="706" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 8, 2026</title></rect>
+<rect x="706" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 9, 2026</title></rect>
+<rect x="706" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 10, 2026</title></rect>
+<rect x="706" y="164" width="12" height="12" rx="3" fill="#08765f"><title>10 contributions on Oct 11, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="1.52s" repeatCount="indefinite"/></rect>
+<rect x="706" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 12, 2026</title></rect>
+<rect x="706" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 13, 2026</title></rect>
+<rect x="706" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 14, 2026</title></rect>
+<rect x="722" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 15, 2026</title></rect>
+<rect x="722" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 16, 2026</title></rect>
+<rect x="722" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 17, 2026</title></rect>
+<rect x="722" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 18, 2026</title></rect>
+<rect x="722" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 19, 2026</title></rect>
+<rect x="722" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 20, 2026</title></rect>
+<rect x="722" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 21, 2026</title></rect>
+<rect x="738" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 22, 2026</title></rect>
+<rect x="738" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 23, 2026</title></rect>
+<rect x="738" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 24, 2026</title></rect>
+<rect x="738" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 25, 2026</title></rect>
+<rect x="738" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 26, 2026</title></rect>
+<rect x="738" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 27, 2026</title></rect>
+<rect x="738" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 28, 2026</title></rect>
+<rect x="754" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 29, 2026</title></rect>
+<rect x="754" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 30, 2026</title></rect>
+<rect x="754" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Oct 31, 2026</title></rect>
 <text x="754" y="104" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" letter-spacing=".6">NOV</text>
-<rect x="754" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 1, 2026</title></rect>
-<rect x="754" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 2, 2026</title></rect>
-<rect x="754" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 3, 2026</title></rect>
-<rect x="770" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 4, 2026</title></rect>
-<rect x="770" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 5, 2026</title></rect>
-<rect x="770" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 6, 2026</title></rect>
-<rect x="770" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 7, 2026</title></rect>
-<rect x="770" y="180" width="12" height="12" rx="3" fill="#77d2b8"><title>5 contributions on Nov 8, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="0.57s" repeatCount="indefinite"/></rect>
-<rect x="770" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 9, 2026</title></rect>
-<rect x="770" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 10, 2026</title></rect>
-<rect x="786" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 11, 2026</title></rect>
-<rect x="786" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 12, 2026</title></rect>
-<rect x="786" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 13, 2026</title></rect>
-<rect x="786" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 14, 2026</title></rect>
-<rect x="786" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 15, 2026</title></rect>
-<rect x="786" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 16, 2026</title></rect>
-<rect x="786" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 17, 2026</title></rect>
-<rect x="802" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 18, 2026</title></rect>
-<rect x="802" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 19, 2026</title></rect>
-<rect x="802" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 20, 2026</title></rect>
-<rect x="802" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 21, 2026</title></rect>
-<rect x="802" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 22, 2026</title></rect>
-<rect x="802" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 23, 2026</title></rect>
-<rect x="802" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 24, 2026</title></rect>
-<rect x="818" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 25, 2026</title></rect>
-<rect x="818" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 26, 2026</title></rect>
-<rect x="818" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 27, 2026</title></rect>
-<rect x="818" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 28, 2026</title></rect>
-<rect x="818" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 29, 2026</title></rect>
-<rect x="818" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 30, 2026</title></rect>
+<rect x="754" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 1, 2026</title></rect>
+<rect x="754" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 2, 2026</title></rect>
+<rect x="754" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 3, 2026</title></rect>
+<rect x="754" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 4, 2026</title></rect>
+<rect x="770" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 5, 2026</title></rect>
+<rect x="770" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 6, 2026</title></rect>
+<rect x="770" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 7, 2026</title></rect>
+<rect x="770" y="164" width="12" height="12" rx="3" fill="#77d2b8"><title>5 contributions on Nov 8, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="0.38s" repeatCount="indefinite"/></rect>
+<rect x="770" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 9, 2026</title></rect>
+<rect x="770" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 10, 2026</title></rect>
+<rect x="770" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 11, 2026</title></rect>
+<rect x="786" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 12, 2026</title></rect>
+<rect x="786" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 13, 2026</title></rect>
+<rect x="786" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 14, 2026</title></rect>
+<rect x="786" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 15, 2026</title></rect>
+<rect x="786" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 16, 2026</title></rect>
+<rect x="786" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 17, 2026</title></rect>
+<rect x="786" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 18, 2026</title></rect>
+<rect x="802" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 19, 2026</title></rect>
+<rect x="802" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 20, 2026</title></rect>
+<rect x="802" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 21, 2026</title></rect>
+<rect x="802" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 22, 2026</title></rect>
+<rect x="802" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 23, 2026</title></rect>
+<rect x="802" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 24, 2026</title></rect>
+<rect x="802" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 25, 2026</title></rect>
+<rect x="818" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 26, 2026</title></rect>
+<rect x="818" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 27, 2026</title></rect>
+<rect x="818" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 28, 2026</title></rect>
+<rect x="818" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 29, 2026</title></rect>
+<rect x="818" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Nov 30, 2026</title></rect>
 <text x="818" y="104" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8" letter-spacing=".6">DEC</text>
-<rect x="818" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 1, 2026</title></rect>
-<rect x="834" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 2, 2026</title></rect>
-<rect x="834" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 3, 2026</title></rect>
-<rect x="834" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 4, 2026</title></rect>
-<rect x="834" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 5, 2026</title></rect>
-<rect x="834" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 6, 2026</title></rect>
-<rect x="834" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 7, 2026</title></rect>
-<rect x="834" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 8, 2026</title></rect>
-<rect x="850" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 9, 2026</title></rect>
-<rect x="850" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 10, 2026</title></rect>
-<rect x="850" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 11, 2026</title></rect>
-<rect x="850" y="164" width="12" height="12" rx="3" fill="#08765f"><title>39 contributions on Dec 12, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="0.57s" repeatCount="indefinite"/></rect>
-<rect x="850" y="180" width="12" height="12" rx="3" fill="#08765f"><title>42 contributions on Dec 13, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="0.76s" repeatCount="indefinite"/></rect>
-<rect x="850" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 14, 2026</title></rect>
-<rect x="850" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 15, 2026</title></rect>
-<rect x="866" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 16, 2026</title></rect>
+<rect x="818" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 1, 2026</title></rect>
+<rect x="818" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 2, 2026</title></rect>
+<rect x="834" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 3, 2026</title></rect>
+<rect x="834" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 4, 2026</title></rect>
+<rect x="834" y="148" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 5, 2026</title></rect>
+<rect x="834" y="164" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 6, 2026</title></rect>
+<rect x="834" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 7, 2026</title></rect>
+<rect x="834" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 8, 2026</title></rect>
+<rect x="834" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 9, 2026</title></rect>
+<rect x="850" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 10, 2026</title></rect>
+<rect x="850" y="132" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 11, 2026</title></rect>
+<rect x="850" y="148" width="12" height="12" rx="3" fill="#08765f"><title>39 contributions on Dec 12, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="0.38s" repeatCount="indefinite"/></rect>
+<rect x="850" y="164" width="12" height="12" rx="3" fill="#08765f"><title>42 contributions on Dec 13, 2026</title><animate attributeName="opacity" values="1;0.72;1" dur="3.2s" begin="0.57s" repeatCount="indefinite"/></rect>
+<rect x="850" y="180" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 14, 2026</title></rect>
+<rect x="850" y="196" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 15, 2026</title></rect>
+<rect x="850" y="212" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 16, 2026</title></rect>
+<rect x="866" y="116" width="12" height="12" rx="3" fill="#e8edf2"><title>0 contributions on Dec 17, 2026</title></rect>
 <g clip-path="url(#heatmapClip)"><rect x="-136" y="116" width="170" height="108" fill="url(#heatmapSweep)" opacity=".8"><animate attributeName="x" from="-136" to="878" dur="8s" repeatCount="indefinite"/></rect></g>
 <text x="925" y="99" fill="#596d7d" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1.5">WEEKLY PACE</text>
 <path d="M925 227H1160" stroke="#e6edf1" stroke-width="1"/>
-<path d="M 925.0 213.1 L 929.5 210.8 L 934.0 199.3 L 938.6 215.5 L 943.1 227.0 L 947.6 227.0 L 952.1 227.0 L 956.6 227.0 L 961.2 227.0 L 965.7 227.0 L 970.2 227.0 L 974.7 227.0 L 979.2 227.0 L 983.8 227.0 L 988.3 222.4 L 992.8 227.0 L 997.3 222.4 L 1001.8 227.0 L 1006.3 227.0 L 1010.9 227.0 L 1015.4 220.1 L 1019.9 227.0 L 1024.4 227.0 L 1028.9 227.0 L 1033.5 227.0 L 1038.0 227.0 L 1042.5 227.0 L 1047.0 227.0 L 1051.5 227.0 L 1056.1 227.0 L 1060.6 227.0 L 1065.1 227.0 L 1069.6 224.7 L 1074.1 222.4 L 1078.7 227.0 L 1083.2 227.0 L 1087.7 227.0 L 1092.2 222.4 L 1096.7 227.0 L 1101.2 143.9 L 1105.8 213.1 L 1110.3 227.0 L 1114.8 227.0 L 1119.3 203.9 L 1123.8 227.0 L 1128.4 227.0 L 1132.9 227.0 L 1137.4 215.5 L 1141.9 227.0 L 1146.4 227.0 L 1151.0 227.0 L 1155.5 136.9 L 1160.0 130.0 L 1160.0 227.0 L 925.0 227.0 Z" fill="url(#wash)"/>
-<path d="M 925.0 213.1 L 929.5 210.8 L 934.0 199.3 L 938.6 215.5 L 943.1 227.0 L 947.6 227.0 L 952.1 227.0 L 956.6 227.0 L 961.2 227.0 L 965.7 227.0 L 970.2 227.0 L 974.7 227.0 L 979.2 227.0 L 983.8 227.0 L 988.3 222.4 L 992.8 227.0 L 997.3 222.4 L 1001.8 227.0 L 1006.3 227.0 L 1010.9 227.0 L 1015.4 220.1 L 1019.9 227.0 L 1024.4 227.0 L 1028.9 227.0 L 1033.5 227.0 L 1038.0 227.0 L 1042.5 227.0 L 1047.0 227.0 L 1051.5 227.0 L 1056.1 227.0 L 1060.6 227.0 L 1065.1 227.0 L 1069.6 224.7 L 1074.1 222.4 L 1078.7 227.0 L 1083.2 227.0 L 1087.7 227.0 L 1092.2 222.4 L 1096.7 227.0 L 1101.2 143.9 L 1105.8 213.1 L 1110.3 227.0 L 1114.8 227.0 L 1119.3 203.9 L 1123.8 227.0 L 1128.4 227.0 L 1132.9 227.0 L 1137.4 215.5 L 1141.9 227.0 L 1146.4 227.0 L 1151.0 227.0 L 1155.5 136.9 L 1160.0 130.0" fill="none" stroke="#058b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle r="4" fill="#058b78" filter="url(#softGlow)"><animateMotion dur="7s" repeatCount="indefinite" path="M 925.0 213.1 L 929.5 210.8 L 934.0 199.3 L 938.6 215.5 L 943.1 227.0 L 947.6 227.0 L 952.1 227.0 L 956.6 227.0 L 961.2 227.0 L 965.7 227.0 L 970.2 227.0 L 974.7 227.0 L 979.2 227.0 L 983.8 227.0 L 988.3 222.4 L 992.8 227.0 L 997.3 222.4 L 1001.8 227.0 L 1006.3 227.0 L 1010.9 227.0 L 1015.4 220.1 L 1019.9 227.0 L 1024.4 227.0 L 1028.9 227.0 L 1033.5 227.0 L 1038.0 227.0 L 1042.5 227.0 L 1047.0 227.0 L 1051.5 227.0 L 1056.1 227.0 L 1060.6 227.0 L 1065.1 227.0 L 1069.6 224.7 L 1074.1 222.4 L 1078.7 227.0 L 1083.2 227.0 L 1087.7 227.0 L 1092.2 222.4 L 1096.7 227.0 L 1101.2 143.9 L 1105.8 213.1 L 1110.3 227.0 L 1114.8 227.0 L 1119.3 203.9 L 1123.8 227.0 L 1128.4 227.0 L 1132.9 227.0 L 1137.4 215.5 L 1141.9 227.0 L 1146.4 227.0 L 1151.0 227.0 L 1155.5 136.9 L 1160.0 130.0"/></circle>
+<path d="M 925.0 220.1 L 929.5 210.8 L 934.0 199.3 L 938.6 215.5 L 943.1 227.0 L 947.6 227.0 L 952.1 227.0 L 956.6 227.0 L 961.2 227.0 L 965.7 227.0 L 970.2 227.0 L 974.7 227.0 L 979.2 227.0 L 983.8 227.0 L 988.3 222.4 L 992.8 227.0 L 997.3 222.4 L 1001.8 227.0 L 1006.3 227.0 L 1010.9 227.0 L 1015.4 220.1 L 1019.9 227.0 L 1024.4 227.0 L 1028.9 227.0 L 1033.5 227.0 L 1038.0 227.0 L 1042.5 227.0 L 1047.0 227.0 L 1051.5 227.0 L 1056.1 227.0 L 1060.6 227.0 L 1065.1 227.0 L 1069.6 224.7 L 1074.1 222.4 L 1078.7 227.0 L 1083.2 227.0 L 1087.7 227.0 L 1092.2 222.4 L 1096.7 227.0 L 1101.2 143.9 L 1105.8 213.1 L 1110.3 227.0 L 1114.8 227.0 L 1119.3 203.9 L 1123.8 227.0 L 1128.4 227.0 L 1132.9 227.0 L 1137.4 215.5 L 1141.9 227.0 L 1146.4 227.0 L 1151.0 227.0 L 1155.5 136.9 L 1160.0 130.0 L 1160.0 227.0 L 925.0 227.0 Z" fill="url(#wash)"/>
+<path d="M 925.0 220.1 L 929.5 210.8 L 934.0 199.3 L 938.6 215.5 L 943.1 227.0 L 947.6 227.0 L 952.1 227.0 L 956.6 227.0 L 961.2 227.0 L 965.7 227.0 L 970.2 227.0 L 974.7 227.0 L 979.2 227.0 L 983.8 227.0 L 988.3 222.4 L 992.8 227.0 L 997.3 222.4 L 1001.8 227.0 L 1006.3 227.0 L 1010.9 227.0 L 1015.4 220.1 L 1019.9 227.0 L 1024.4 227.0 L 1028.9 227.0 L 1033.5 227.0 L 1038.0 227.0 L 1042.5 227.0 L 1047.0 227.0 L 1051.5 227.0 L 1056.1 227.0 L 1060.6 227.0 L 1065.1 227.0 L 1069.6 224.7 L 1074.1 222.4 L 1078.7 227.0 L 1083.2 227.0 L 1087.7 227.0 L 1092.2 222.4 L 1096.7 227.0 L 1101.2 143.9 L 1105.8 213.1 L 1110.3 227.0 L 1114.8 227.0 L 1119.3 203.9 L 1123.8 227.0 L 1128.4 227.0 L 1132.9 227.0 L 1137.4 215.5 L 1141.9 227.0 L 1146.4 227.0 L 1151.0 227.0 L 1155.5 136.9 L 1160.0 130.0" fill="none" stroke="#058b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle r="4" fill="#058b78" filter="url(#softGlow)"><animateMotion dur="7s" repeatCount="indefinite" path="M 925.0 220.1 L 929.5 210.8 L 934.0 199.3 L 938.6 215.5 L 943.1 227.0 L 947.6 227.0 L 952.1 227.0 L 956.6 227.0 L 961.2 227.0 L 965.7 227.0 L 970.2 227.0 L 974.7 227.0 L 979.2 227.0 L 983.8 227.0 L 988.3 222.4 L 992.8 227.0 L 997.3 222.4 L 1001.8 227.0 L 1006.3 227.0 L 1010.9 227.0 L 1015.4 220.1 L 1019.9 227.0 L 1024.4 227.0 L 1028.9 227.0 L 1033.5 227.0 L 1038.0 227.0 L 1042.5 227.0 L 1047.0 227.0 L 1051.5 227.0 L 1056.1 227.0 L 1060.6 227.0 L 1065.1 227.0 L 1069.6 224.7 L 1074.1 222.4 L 1078.7 227.0 L 1083.2 227.0 L 1087.7 227.0 L 1092.2 222.4 L 1096.7 227.0 L 1101.2 143.9 L 1105.8 213.1 L 1110.3 227.0 L 1114.8 227.0 L 1119.3 203.9 L 1123.8 227.0 L 1128.4 227.0 L 1132.9 227.0 L 1137.4 215.5 L 1141.9 227.0 L 1146.4 227.0 L 1151.0 227.0 L 1155.5 136.9 L 1160.0 130.0"/></circle>
 <text x="925" y="246" fill="#758897" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">weekly contributions · peak 42</text>
 <text x="34" y="279" fill="#596d7d" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">Less</text>
 <rect x="68" y="270" width="12" height="12" rx="3" fill="#e8edf2"/>
