@@ -1,14 +1,10 @@
 {
   "login": "pkhunter47",
-  "generatedAt": "2026-12-25T11:28:49.542401+00:00",
-  "totalContributions": 207,
-  "activeDays": 26,
+  "generatedAt": "2026-12-26T10:55:46.192572+00:00",
+  "totalContributions": 205,
+  "activeDays": 25,
   "longestStreak": 2,
   "days": [
-    {
-      "date": "2025-12-26",
-      "count": 2
-    },
     {
       "date": "2025-12-27",
       "count": 2
@@ -1464,10 +1460,14 @@
     {
       "date": "2026-12-25",
       "count": 0
+    },
+    {
+      "date": "2026-12-26",
+      "count": 0
     }
   ],
   "weeklyContributions": [
-    4,
+    2,
     12,
     5,
     0,
